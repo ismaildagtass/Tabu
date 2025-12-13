@@ -1,0 +1,8660 @@
+[
+    {
+        "id": "1",
+        "word": "Kedi",
+        "forbidden": [
+            "Miyav",
+            "Pati",
+            "Tüy",
+            "Süt",
+            "Fare"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "2",
+        "word": "Köpek",
+        "forbidden": [
+            "Havlamak",
+            "Sadık",
+            "Kemik",
+            "Tasması",
+            "Pati"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "3",
+        "word": "Kuş",
+        "forbidden": [
+            "Kanat",
+            "Uçmak",
+            "Gaga",
+            "Kafes",
+            "Ötmek"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "4",
+        "word": "Balık",
+        "forbidden": [
+            "Su",
+            "Deniz",
+            "Yüzmek",
+            "Akvaryum",
+            "Pullu"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "5",
+        "word": "At",
+        "forbidden": [
+            "Binmek",
+            "Yarış",
+            "Nal",
+            "Yele",
+            "Dörtnala"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "6",
+        "word": "Tavşan",
+        "forbidden": [
+            "Havuç",
+            "Zıplamak",
+            "Kulak",
+            "Diş",
+            "Beyaz"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "7",
+        "word": "Aslan",
+        "forbidden": [
+            "Orman",
+            "Kral",
+            "Yele",
+            "Kükremek",
+            "Vahşi"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "8",
+        "word": "Fil",
+        "forbidden": [
+            "Hortum",
+            "Büyük",
+            "Kulak",
+            "Diş",
+            "Afrika"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "9",
+        "word": "Maymun",
+        "forbidden": [
+            "Muz",
+            "Ağaç",
+            "Tırmanmak",
+            "Orman",
+            "Taklit"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "10",
+        "word": "İnek",
+        "forbidden": [
+            "Süt",
+            "Çiftlik",
+            "Ot",
+            "Benekli",
+            "Möö"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "11",
+        "word": "Koyun",
+        "forbidden": [
+            "Yün",
+            "Kuzu",
+            "Melemek",
+            "Çoban",
+            "Sürü"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "12",
+        "word": "Tavuk",
+        "forbidden": [
+            "Yumurta",
+            "Kümes",
+            "Horoz",
+            "Civciv",
+            "Kanat"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "13",
+        "word": "Yılan",
+        "forbidden": [
+            "Sürünmek",
+            "Zehir",
+            "Uzun",
+            "Dil",
+            "Tıslamak"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "14",
+        "word": "Ayı",
+        "forbidden": [
+            "Bal",
+            "Kış Uykusu",
+            "Orman",
+            "Post",
+            "Pençe"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "15",
+        "word": "Arı",
+        "forbidden": [
+            "Bal",
+            "Kovan",
+            "İğne",
+            "Sarı",
+            "Vız"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "16",
+        "word": "Kelebek",
+        "forbidden": [
+            "Tırtıl",
+            "Renkli",
+            "Uçmak",
+            "Kanat",
+            "Koza"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "17",
+        "word": "Örümcek",
+        "forbidden": [
+            "Ağ",
+            "Sekiz",
+            "Bacak",
+            "Korkunç",
+            "Böcek"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "18",
+        "word": "Karınca",
+        "forbidden": [
+            "Çalışkan",
+            "Küçük",
+            "Koloni",
+            "Yuva",
+            "Taşımak"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "19",
+        "word": "Sinek",
+        "forbidden": [
+            "Vız",
+            "Kanat",
+            "Çöp",
+            "Uçmak",
+            "Böcek"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "20",
+        "word": "Fare",
+        "forbidden": [
+            "Peynir",
+            "Kedi",
+            "Kapan",
+            "Kemirmek",
+            "Delik"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "21",
+        "word": "Zürafa",
+        "forbidden": [
+            "Boyun",
+            "Uzun",
+            "Afrika",
+            "Benekli",
+            "Ağaç"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "22",
+        "word": "Penguen",
+        "forbidden": [
+            "Kutup",
+            "Buz",
+            "Uçmak",
+            "Smokin",
+            "Yürümek"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "23",
+        "word": "Kanguru",
+        "forbidden": [
+            "Avustralya",
+            "Zıplamak",
+            "Kese",
+            "Yavru",
+            "Kuyruk"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "24",
+        "word": "Yunus",
+        "forbidden": [
+            "Deniz",
+            "Akıllı",
+            "Balık",
+            "Atlamak",
+            "Show"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "25",
+        "word": "Kaplumbağa",
+        "forbidden": [
+            "Kabuk",
+            "Yavaş",
+            "Yeşil",
+            "Tosbağa",
+            "Sürünmek"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "26",
+        "word": "Kurbağa",
+        "forbidden": [
+            "Yeşil",
+            "Vırak",
+            "Zıplamak",
+            "Dere",
+            "Prens"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "27",
+        "word": "Domuz",
+        "forbidden": [
+            "Pembe",
+            "Çiftlik",
+            "Burun",
+            "Kuyruk",
+            "Çamur"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "28",
+        "word": "Kurt",
+        "forbidden": [
+            "Ulumak",
+            "Orman",
+            "Sürü",
+            "Köpek",
+            "Dolunay"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "29",
+        "word": "Tilki",
+        "forbidden": [
+            "Kurnaz",
+            "Turuncu",
+            "Kuyruk",
+            "Orman",
+            "Masal"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "30",
+        "word": "Baykuş",
+        "forbidden": [
+            "Gece",
+            "Göz",
+            "Uçmak",
+            "Bilge",
+            "Huu"
+        ],
+        "category": "animals",
+        "difficulty": "easy"
+    },
+    {
+        "id": "31",
+        "word": "Zebra",
+        "forbidden": [
+            "Çizgili",
+            "Afrika",
+            "At",
+            "Siyah Beyaz",
+            "Ot"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "32",
+        "word": "Gergedan",
+        "forbidden": [
+            "Boynuz",
+            "Büyük",
+            "Afrika",
+            "Gri",
+            "Sert"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "33",
+        "word": "Su Aygırı",
+        "forbidden": [
+            "Nehir",
+            "Büyük",
+            "Afrika",
+            "Tehlikeli",
+            "Ağır"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "34",
+        "word": "Timsah",
+        "forbidden": [
+            "Nehir",
+            "Diş",
+            "Sürüngen",
+            "Yeşil",
+            "Tehlikeli"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "35",
+        "word": "Deve",
+        "forbidden": [
+            "Hörgüç",
+            "Çöl",
+            "Su",
+            "Kum",
+            "Taşımak"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "36",
+        "word": "Lama",
+        "forbidden": [
+            "Tükürmek",
+            "Yün",
+            "Güney Amerika",
+            "Boyun",
+            "Hayvan"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "37",
+        "word": "Koala",
+        "forbidden": [
+            "Okaliptüs",
+            "Avustralya",
+            "Ağaç",
+            "Uyku",
+            "Ayı"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "38",
+        "word": "Panda",
+        "forbidden": [
+            "Bambu",
+            "Çin",
+            "Siyah Beyaz",
+            "Ayı",
+            "Nesli Tükenmek"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "39",
+        "word": "Goril",
+        "forbidden": [
+            "Maymun",
+            "Büyük",
+            "Güçlü",
+            "Orman",
+            "King Kong"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "40",
+        "word": "Şempanze",
+        "forbidden": [
+            "Maymun",
+            "Zeki",
+            "İnsan",
+            "Orman",
+            "Alet"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "41",
+        "word": "Kartal",
+        "forbidden": [
+            "Yırtıcı",
+            "Kuş",
+            "Gök",
+            "Pençe",
+            "Beşiktaş"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "42",
+        "word": "Şahin",
+        "forbidden": [
+            "Kuş",
+            "Göz",
+            "Hızlı",
+            "Avcı",
+            "Pençe"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "43",
+        "word": "Akrep",
+        "forbidden": [
+            "Zehir",
+            "Kuyruk",
+            "Çöl",
+            "Siyah",
+            "Böcek"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "44",
+        "word": "Yengeç",
+        "forbidden": [
+            "Deniz",
+            "Kıskaç",
+            "Yan",
+            "Yürümek",
+            "Kabuk"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "45",
+        "word": "Istakoz",
+        "forbidden": [
+            "Deniz",
+            "Lüks",
+            "Yemek",
+            "Kıskaç",
+            "Kırmızı"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "46",
+        "word": "Ahtapot",
+        "forbidden": [
+            "Sekiz",
+            "Kol",
+            "Deniz",
+            "Mürekkep",
+            "Yumuşak"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "47",
+        "word": "Denizanası",
+        "forbidden": [
+            "Şeffaf",
+            "Deniz",
+            "Yakmak",
+            "Jel",
+            "Yüzmek"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "48",
+        "word": "Köpekbalığı",
+        "forbidden": [
+            "Deniz",
+            "Diş",
+            "Yüzgeç",
+            "Jaws",
+            "Tehlikeli"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "49",
+        "word": "Balina",
+        "forbidden": [
+            "Büyük",
+            "Deniz",
+            "Memeli",
+            "Mavi",
+            "Okyanus"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "50",
+        "word": "Fok",
+        "forbidden": [
+            "Kutup",
+            "Deniz",
+            "Balık",
+            "Top",
+            "Sevimli"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "51",
+        "word": "Sincap",
+        "forbidden": [
+            "Ceviz",
+            "Fındık",
+            "Ağaç",
+            "Kuyruk",
+            "Kemirgen"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "52",
+        "word": "Kirpi",
+        "forbidden": [
+            "Diken",
+            "Ok",
+            "Top",
+            "Korunmak",
+            "Hayvan"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "53",
+        "word": "Yarasa",
+        "forbidden": [
+            "Gece",
+            "Mağara",
+            "Uçmak",
+            "Batman",
+            "Kan"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "54",
+        "word": "Bukalemun",
+        "forbidden": [
+            "Renk",
+            "Değişmek",
+            "Dil",
+            "Sürüngen",
+            "Kamuflaj"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "55",
+        "word": "İguana",
+        "forbidden": [
+            "Sürüngen",
+            "Yeşil",
+            "Kertenkele",
+            "Evcil",
+            "Tropikal"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "56",
+        "word": "Ornitorenk",
+        "forbidden": [
+            "Gaga",
+            "Memeli",
+            "Yumurta",
+            "Avustralya",
+            "Su"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "57",
+        "word": "Armadillo",
+        "forbidden": [
+            "Zırh",
+            "Top",
+            "Hayvan",
+            "Kabuk",
+            "Güney Amerika"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "58",
+        "word": "Tembel Hayvan",
+        "forbidden": [
+            "Yavaş",
+            "Ağaç",
+            "Uyku",
+            "Tırnak",
+            "Zootopia"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "59",
+        "word": "Mirket",
+        "forbidden": [
+            "Gözcü",
+            "Afrika",
+            "Sürü",
+            "Ayakta",
+            "Çöl"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "60",
+        "word": "Lemur",
+        "forbidden": [
+            "Madagaskar",
+            "Kuyruk",
+            "Göz",
+            "Halkalı",
+            "Maymun"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "61",
+        "word": "Tapir",
+        "forbidden": [
+            "Burun",
+            "Orman",
+            "Güney Amerika",
+            "Siyah Beyaz",
+            "Hayvan"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "62",
+        "word": "Porsuk",
+        "forbidden": [
+            "Bal",
+            "Siyah Beyaz",
+            "Agresif",
+            "Orman",
+            "Kazmak"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "63",
+        "word": "Kunduz",
+        "forbidden": [
+            "Baraj",
+            "Diş",
+            "Nehir",
+            "Ağaç",
+            "Kemirmek"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "64",
+        "word": "Su Samuru",
+        "forbidden": [
+            "Nehir",
+            "Deniz",
+            "El Ele",
+            "Yüzmek",
+            "Taş"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "65",
+        "word": "Flamingo",
+        "forbidden": [
+            "Pembe",
+            "Tek Ayak",
+            "Kuş",
+            "Su",
+            "Uzun"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "66",
+        "word": "Pelikan",
+        "forbidden": [
+            "Gaga",
+            "Kese",
+            "Balık",
+            "Kuş",
+            "Deniz"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "67",
+        "word": "Devekuşu",
+        "forbidden": [
+            "Hızlı",
+            "Koşmak",
+            "Kuş",
+            "Uçamaz",
+            "Yumurta"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "68",
+        "word": "Akbaba",
+        "forbidden": [
+            "Leş",
+            "Kuş",
+            "Çöl",
+            "Uçmak",
+            "Kel"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "69",
+        "word": "Atmaca",
+        "forbidden": [
+            "Kuş",
+            "Avcı",
+            "Hızlı",
+            "Karadeniz",
+            "Pençe"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "70",
+        "word": "Köstebek",
+        "forbidden": [
+            "Toprak",
+            "Kazmak",
+            "Kör",
+            "Tünel",
+            "Yeraltı"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "71",
+        "word": "Elma",
+        "forbidden": [
+            "Kırmızı",
+            "Meyve",
+            "Ağaç",
+            "Kütür",
+            "Yeşil"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "72",
+        "word": "Muz",
+        "forbidden": [
+            "Sarı",
+            "Maymun",
+            "Meyve",
+            "Kabuk",
+            "Uzun"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "73",
+        "word": "Ekmek",
+        "forbidden": [
+            "Fırın",
+            "Un",
+            "Kahvaltı",
+            "Dilim",
+            "Buğday"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "74",
+        "word": "Su",
+        "forbidden": [
+            "İçmek",
+            "Hayat",
+            "Sıvı",
+            "Şişe",
+            "Musluk"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "75",
+        "word": "Süt",
+        "forbidden": [
+            "İnek",
+            "Beyaz",
+            "İçmek",
+            "Kalsiyum",
+            "Kahvaltı"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "76",
+        "word": "Yumurta",
+        "forbidden": [
+            "Tavuk",
+            "Kahvaltı",
+            "Beyaz",
+            "Sarı",
+            "Omlet"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "77",
+        "word": "Peynir",
+        "forbidden": [
+            "Süt",
+            "Kahvaltı",
+            "Fare",
+            "Delikli",
+            "Kaşar"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "78",
+        "word": "Zeytin",
+        "forbidden": [
+            "Siyah",
+            "Yeşil",
+            "Kahvaltı",
+            "Yağ",
+            "Dal"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "79",
+        "word": "Çay",
+        "forbidden": [
+            "İçmek",
+            "Sıcak",
+            "Kahvaltı",
+            "Bardak",
+            "Dem"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "80",
+        "word": "Kahve",
+        "forbidden": [
+            "Türk",
+            "Sıcak",
+            "Fincan",
+            "Kafein",
+            "Sabah"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "81",
+        "word": "Pizza",
+        "forbidden": [
+            "İtalya",
+            "Hamur",
+            "Peynir",
+            "Dilim",
+            "Fırın"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "82",
+        "word": "Hamburger",
+        "forbidden": [
+            "Fast Food",
+            "Et",
+            "Ekmek",
+            "Patates",
+            "Köfte"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "83",
+        "word": "Makarna",
+        "forbidden": [
+            "İtalya",
+            "Hamur",
+            "Sos",
+            "Haşlamak",
+            "Spagetti"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "84",
+        "word": "Pilav",
+        "forbidden": [
+            "Pirinç",
+            "Yemek",
+            "Beyaz",
+            "Tane",
+            "Tereyağı"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "85",
+        "word": "Çorba",
+        "forbidden": [
+            "Sıcak",
+            "Kaşık",
+            "Kase",
+            "İçmek",
+            "Başlangıç"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "86",
+        "word": "Salata",
+        "forbidden": [
+            "Marul",
+            "Domates",
+            "Salatalık",
+            "Yağ",
+            "Limon"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "87",
+        "word": "Dondurma",
+        "forbidden": [
+            "Soğuk",
+            "Yaz",
+            "Külah",
+            "Maraş",
+            "Tatlı"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "88",
+        "word": "Çikolata",
+        "forbidden": [
+            "Tatlı",
+            "Kakao",
+            "Sütlü",
+            "Bitter",
+            "Şeker"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "89",
+        "word": "Pasta",
+        "forbidden": [
+            "Doğum Günü",
+            "Mum",
+            "Tatlı",
+            "Krema",
+            "Dilim"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "90",
+        "word": "Karpuz",
+        "forbidden": [
+            "Yaz",
+            "Kırmızı",
+            "Çekirdek",
+            "Kabuk",
+            "Meyve"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "91",
+        "word": "Kavun",
+        "forbidden": [
+            "Sarı",
+            "Yaz",
+            "Meyve",
+            "Tatlı",
+            "Kokulu"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "92",
+        "word": "Çilek",
+        "forbidden": [
+            "Kırmızı",
+            "Meyve",
+            "Reçel",
+            "Tatlı",
+            "Küçük"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "93",
+        "word": "Kiraz",
+        "forbidden": [
+            "Kırmızı",
+            "Çift",
+            "Meyve",
+            "Sap",
+            "Yaz"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "94",
+        "word": "Üzüm",
+        "forbidden": [
+            "Salkım",
+            "Bağ",
+            "Şarap",
+            "Yeşil",
+            "Mor"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "95",
+        "word": "Portakal",
+        "forbidden": [
+            "Turuncu",
+            "Kış",
+            "C Vitamini",
+            "Meyve",
+            "Suyu"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "96",
+        "word": "Limon",
+        "forbidden": [
+            "Ekşi",
+            "Sarı",
+            "C Vitamini",
+            "Salata",
+            "Çay"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "97",
+        "word": "Patates",
+        "forbidden": [
+            "Kızartma",
+            "Cips",
+            "Sarı",
+            "Yemek",
+            "Toprak"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "98",
+        "word": "Domates",
+        "forbidden": [
+            "Kırmızı",
+            "Salça",
+            "Menemen",
+            "Sebze",
+            "Yaz"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "99",
+        "word": "Soğan",
+        "forbidden": [
+            "Göz",
+            "Ağlamak",
+            "Yemek",
+            "Kokmak",
+            "Katman"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "100",
+        "word": "Sarımsak",
+        "forbidden": [
+            "Koku",
+            "Diş",
+            "Yoğurt",
+            "Yemek",
+            "Beyaz"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "101",
+        "word": "Mantı",
+        "forbidden": [
+            "Kayseri",
+            "Yoğurt",
+            "Hamur",
+            "Sarımsak",
+            "Kaşık"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "102",
+        "word": "Lahmacun",
+        "forbidden": [
+            "Türk",
+            "Pizza",
+            "Kıyma",
+            "Limon",
+            "Maydanoz"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "103",
+        "word": "Döner",
+        "forbidden": [
+            "Et",
+            "Tavuk",
+            "Dürüm",
+            "Ekmek",
+            "Bıçak"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "104",
+        "word": "İskender",
+        "forbidden": [
+            "Bursa",
+            "Döner",
+            "Yoğurt",
+            "Tereyağı",
+            "Sos"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "105",
+        "word": "Köfte",
+        "forbidden": [
+            "Kıyma",
+            "Izgara",
+            "Ekmek",
+            "Patates",
+            "Yuvarlak"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "106",
+        "word": "Dolma",
+        "forbidden": [
+            "Biber",
+            "Pirinç",
+            "Sarma",
+            "Zeytinyağı",
+            "Yemek"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "107",
+        "word": "Sarma",
+        "forbidden": [
+            "Yaprak",
+            "Üzüm",
+            "Pirinç",
+            "Limon",
+            "İnce"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "108",
+        "word": "Börek",
+        "forbidden": [
+            "Yufka",
+            "Peynir",
+            "Ispanak",
+            "Fırın",
+            "Çay"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "109",
+        "word": "Simit",
+        "forbidden": [
+            "Susam",
+            "Yuvarlak",
+            "Çay",
+            "Sokak",
+            "Kahvaltı"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "110",
+        "word": "Baklava",
+        "forbidden": [
+            "Tatlı",
+            "Fıstık",
+            "Ceviz",
+            "Şerbet",
+            "Yufka"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "111",
+        "word": "Künefe",
+        "forbidden": [
+            "Hatay",
+            "Peynir",
+            "Kadayıf",
+            "Şerbet",
+            "Sıcak"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "112",
+        "word": "Sütlaç",
+        "forbidden": [
+            "Süt",
+            "Pirinç",
+            "Tatlı",
+            "Fırın",
+            "Tarçın"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "113",
+        "word": "Ayran",
+        "forbidden": [
+            "Yoğurt",
+            "Su",
+            "Tuz",
+            "İçecek",
+            "Köpük"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "114",
+        "word": "Şalgam",
+        "forbidden": [
+            "Adana",
+            "Acı",
+            "Kırmızı",
+            "İçecek",
+            "Havuç"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "115",
+        "word": "Boza",
+        "forbidden": [
+            "Kış",
+            "Leblebi",
+            "Darı",
+            "İçecek",
+            "Ekşi"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "116",
+        "word": "Sahlep",
+        "forbidden": [
+            "Kış",
+            "Sıcak",
+            "Tarçın",
+            "Süt",
+            "Beyaz"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "117",
+        "word": "Kestane",
+        "forbidden": [
+            "Kış",
+            "Soba",
+            "Kebap",
+            "Ağaç",
+            "Çizmek"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "118",
+        "word": "Mısır",
+        "forbidden": [
+            "Sarı",
+            "Koçan",
+            "Patlamış",
+            "Sinema",
+            "Haşlama"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "119",
+        "word": "Balık Ekmek",
+        "forbidden": [
+            "Eminönü",
+            "Deniz",
+            "Soğan",
+            "Limon",
+            "Izgara"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "120",
+        "word": "Kokoreç",
+        "forbidden": [
+            "Bağırsak",
+            "Ekmek",
+            "Baharat",
+            "Sokak",
+            "Izgara"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "121",
+        "word": "Suşi",
+        "forbidden": [
+            "Japon",
+            "Çiğ",
+            "Balık",
+            "Pirinç",
+            "Yosun"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "122",
+        "word": "Taco",
+        "forbidden": [
+            "Meksika",
+            "Tortilla",
+            "Acı",
+            "Et",
+            "Salsa"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "123",
+        "word": "Lazanya",
+        "forbidden": [
+            "İtalya",
+            "Katman",
+            "Kıyma",
+            "Beşamel",
+            "Fırın"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "124",
+        "word": "Risotto",
+        "forbidden": [
+            "İtalya",
+            "Pirinç",
+            "Kremalı",
+            "Mantar",
+            "Yemek"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "125",
+        "word": "Kruvasan",
+        "forbidden": [
+            "Fransa",
+            "Hilal",
+            "Hamur",
+            "Tereyağı",
+            "Kahvaltı"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "126",
+        "word": "Waffle",
+        "forbidden": [
+            "Hamur",
+            "Çikolata",
+            "Meyve",
+            "Kare",
+            "Tatlı"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "127",
+        "word": "Cheesecake",
+        "forbidden": [
+            "Peynir",
+            "Tatlı",
+            "Kek",
+            "Limon",
+            "Frambuaz"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "128",
+        "word": "Tiramisu",
+        "forbidden": [
+            "İtalya",
+            "Kahve",
+            "Kedi Dili",
+            "Mascarpone",
+            "Tatlı"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "129",
+        "word": "Makaron",
+        "forbidden": [
+            "Fransa",
+            "Renkli",
+            "Tatlı",
+            "Badem",
+            "Kurabiye"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "130",
+        "word": "Fondü",
+        "forbidden": [
+            "Peynir",
+            "Çikolata",
+            "Batırmak",
+            "İsviçre",
+            "Sıcak"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "131",
+        "word": "Guacamole",
+        "forbidden": [
+            "Avokado",
+            "Meksika",
+            "Sos",
+            "Yeşil",
+            "Cips"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "132",
+        "word": "Humus",
+        "forbidden": [
+            "Nohut",
+            "Tahin",
+            "Meze",
+            "Orta Doğu",
+            "Limon"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "133",
+        "word": "Falafel",
+        "forbidden": [
+            "Nohut",
+            "Kızartma",
+            "Top",
+            "Vejetaryen",
+            "Orta Doğu"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "134",
+        "word": "Noodle",
+        "forbidden": [
+            "Erişte",
+            "Çin",
+            "Uzak Doğu",
+            "Çubuk",
+            "Hazır"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "135",
+        "word": "Köri",
+        "forbidden": [
+            "Baharat",
+            "Hint",
+            "Sarı",
+            "Tavuk",
+            "Sos"
+        ],
+        "category": "food",
+        "difficulty": "hard"
+    },
+    {
+        "id": "136",
+        "word": "Telefon",
+        "forbidden": [
+            "Aramak",
+            "Mobil",
+            "Ekran",
+            "Konuşmak",
+            "Akıllı"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "137",
+        "word": "Bilgisayar",
+        "forbidden": [
+            "Klavye",
+            "Ekran",
+            "Mouse",
+            "İnternet",
+            "Oyun"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "138",
+        "word": "Televizyon",
+        "forbidden": [
+            "İzlemek",
+            "Kumanda",
+            "Ekran",
+            "Dizi",
+            "Haber"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "139",
+        "word": "Araba",
+        "forbidden": [
+            "Sürmek",
+            "Tekerlek",
+            "Direksiyon",
+            "Yol",
+            "Marka"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "140",
+        "word": "Masa",
+        "forbidden": [
+            "Sandalye",
+            "Yemek",
+            "Ders",
+            "Ahşap",
+            "Ayak"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "141",
+        "word": "Sandalye",
+        "forbidden": [
+            "Oturmak",
+            "Masa",
+            "Ayak",
+            "Sırt",
+            "Ahşap"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "142",
+        "word": "Yatak",
+        "forbidden": [
+            "Uyumak",
+            "Yastık",
+            "Yorgan",
+            "Gece",
+            "Oda"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "143",
+        "word": "Dolap",
+        "forbidden": [
+            "Kıyafet",
+            "Saklamak",
+            "Raf",
+            "Kapak",
+            "Mobilya"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "144",
+        "word": "Kapı",
+        "forbidden": [
+            "Açmak",
+            "Kapatmak",
+            "Girmek",
+            "Çıkmak",
+            "Kilit"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "145",
+        "word": "Pencere",
+        "forbidden": [
+            "Cam",
+            "Açmak",
+            "Manzara",
+            "Perde",
+            "Hava"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "146",
+        "word": "Kalem",
+        "forbidden": [
+            "Yazmak",
+            "Kağıt",
+            "Silgi",
+            "Uç",
+            "Mürekkep"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "147",
+        "word": "Defter",
+        "forbidden": [
+            "Yazmak",
+            "Kağıt",
+            "Okul",
+            "Sayfa",
+            "Not"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "148",
+        "word": "Kitap",
+        "forbidden": [
+            "Okumak",
+            "Sayfa",
+            "Yazar",
+            "Hikaye",
+            "Bilgi"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "149",
+        "word": "Çanta",
+        "forbidden": [
+            "Taşımak",
+            "Okul",
+            "Sırt",
+            "Kol",
+            "İçine"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "150",
+        "word": "Ayakkabı",
+        "forbidden": [
+            "Giyinmek",
+            "Ayak",
+            "Yürümek",
+            "Bağcık",
+            "Çift"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "151",
+        "word": "Gözlük",
+        "forbidden": [
+            "Göz",
+            "Görmek",
+            "Cam",
+            "Çerçeve",
+            "Numaralı"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "152",
+        "word": "Saat",
+        "forbidden": [
+            "Zaman",
+            "Kol",
+            "Duvar",
+            "Dakika",
+            "Saniye"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "153",
+        "word": "Anahtar",
+        "forbidden": [
+            "Kilit",
+            "Açmak",
+            "Kapı",
+            "Metal",
+            "Ev"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "154",
+        "word": "Para",
+        "forbidden": [
+            "Harcamak",
+            "Kağıt",
+            "Madeni",
+            "Cüzdan",
+            "Alışveriş"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "155",
+        "word": "Cüzdan",
+        "forbidden": [
+            "Para",
+            "Kart",
+            "Deri",
+            "Cep",
+            "Saklamak"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "156",
+        "word": "Bardak",
+        "forbidden": [
+            "Su",
+            "İçmek",
+            "Cam",
+            "Çay",
+            "Kulp"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "157",
+        "word": "Tabak",
+        "forbidden": [
+            "Yemek",
+            "Porselen",
+            "Yuvarlak",
+            "Servis",
+            "Mutfak"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "158",
+        "word": "Çatal",
+        "forbidden": [
+            "Yemek",
+            "Batırmak",
+            "Metal",
+            "Mutfak",
+            "Kaşık"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "159",
+        "word": "Kaşık",
+        "forbidden": [
+            "Çorba",
+            "Yemek",
+            "Metal",
+            "Mutfak",
+            "Çatal"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "160",
+        "word": "Bıçak",
+        "forbidden": [
+            "Kesmek",
+            "Keskin",
+            "Mutfak",
+            "Metal",
+            "Ekmek"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "161",
+        "word": "Tencere",
+        "forbidden": [
+            "Yemek",
+            "Pişirmek",
+            "Kapak",
+            "Mutfak",
+            "Çelik"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "162",
+        "word": "Tava",
+        "forbidden": [
+            "Kızartmak",
+            "Yumurta",
+            "Mutfak",
+            "Sap",
+            "Teflon"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "163",
+        "word": "Ütü",
+        "forbidden": [
+            "Kıyafet",
+            "Sıcak",
+            "Buhar",
+            "Düzeltmek",
+            "Ev"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "164",
+        "word": "Süpürge",
+        "forbidden": [
+            "Temizlik",
+            "Toz",
+            "Elektrikli",
+            "Ev",
+            "Çekmek"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "165",
+        "word": "Çamaşır Makinesi",
+        "forbidden": [
+            "Yıkamak",
+            "Kıyafet",
+            "Temiz",
+            "Su",
+            "Deterjan"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "166",
+        "word": "Bulaşık Makinesi",
+        "forbidden": [
+            "Yıkamak",
+            "Tabak",
+            "Mutfak",
+            "Su",
+            "Deterjan"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "167",
+        "word": "Buzdolabı",
+        "forbidden": [
+            "Soğuk",
+            "Yiyecek",
+            "Mutfak",
+            "Saklamak",
+            "Dondurucu"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "168",
+        "word": "Fırın",
+        "forbidden": [
+            "Pişirmek",
+            "Sıcak",
+            "Kek",
+            "Börek",
+            "Mutfak"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "169",
+        "word": "Ocak",
+        "forbidden": [
+            "Ateş",
+            "Yemek",
+            "Pişirmek",
+            "Gaz",
+            "Mutfak"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "170",
+        "word": "Kettle",
+        "forbidden": [
+            "Su",
+            "Isıtmak",
+            "Çay",
+            "Kahve",
+            "Elektrikli"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "171",
+        "word": "Tost Makinesi",
+        "forbidden": [
+            "Ekmek",
+            "Sıcak",
+            "Kaşar",
+            "Kahvaltı",
+            "Basmak"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "172",
+        "word": "Mikser",
+        "forbidden": [
+            "Çırpmak",
+            "Kek",
+            "Mutfak",
+            "Elektrikli",
+            "Karıştırmak"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "173",
+        "word": "Blender",
+        "forbidden": [
+            "Parçalamak",
+            "Meyve",
+            "Smoothie",
+            "Mutfak",
+            "Elektrikli"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "174",
+        "word": "Saç Kurutma Makinesi",
+        "forbidden": [
+            "Fön",
+            "Sıcak",
+            "Hava",
+            "Banyo",
+            "Islak"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "175",
+        "word": "Tarak",
+        "forbidden": [
+            "Saç",
+            "Düzeltmek",
+            "Fırça",
+            "Plastik",
+            "Bakım"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "176",
+        "word": "Diş Fırçası",
+        "forbidden": [
+            "Macun",
+            "Temiz",
+            "Ağız",
+            "Sabah",
+            "Akşam"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "177",
+        "word": "Havlu",
+        "forbidden": [
+            "Kurulanmak",
+            "Banyo",
+            "Yüz",
+            "Yumuşak",
+            "Pamuk"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "178",
+        "word": "Sabun",
+        "forbidden": [
+            "Yıkamak",
+            "El",
+            "Köpük",
+            "Temiz",
+            "Koku"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "179",
+        "word": "Şampuan",
+        "forbidden": [
+            "Saç",
+            "Yıkamak",
+            "Köpük",
+            "Duş",
+            "Temiz"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "180",
+        "word": "Ayna",
+        "forbidden": [
+            "Bakmak",
+            "Yansıma",
+            "Cam",
+            "Görmek",
+            "Kendin"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "181",
+        "word": "Terlik",
+        "forbidden": [
+            "Ayak",
+            "Ev",
+            "Rahat",
+            "Giyinmek",
+            "Yaz"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "182",
+        "word": "Şemsiye",
+        "forbidden": [
+            "Yağmur",
+            "Islanmak",
+            "Açmak",
+            "Su",
+            "Korunmak"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "183",
+        "word": "Battaniye",
+        "forbidden": [
+            "Örtmek",
+            "Sıcak",
+            "Kış",
+            "Yatak",
+            "Yün"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "184",
+        "word": "Yastık",
+        "forbidden": [
+            "Baş",
+            "Uyumak",
+            "Yatak",
+            "Yumuşak",
+            "Kılıf"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "185",
+        "word": "Perde",
+        "forbidden": [
+            "Pencere",
+            "Güneş",
+            "Kapatmak",
+            "Kumaş",
+            "Ev"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "186",
+        "word": "Matkap",
+        "forbidden": [
+            "Delmek",
+            "Duvar",
+            "Usta",
+            "Elektrikli",
+            "Ses"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "187",
+        "word": "Çekiç",
+        "forbidden": [
+            "Çivi",
+            "Vurmak",
+            "Usta",
+            "Tamir",
+            "Sap"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "188",
+        "word": "Tornavida",
+        "forbidden": [
+            "Vida",
+            "Sıkmak",
+            "Tamir",
+            "Usta",
+            "Döndürmek"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "189",
+        "word": "Pense",
+        "forbidden": [
+            "Tutmak",
+            "Sıkmak",
+            "Tel",
+            "Tamir",
+            "Metal"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "190",
+        "word": "Testere",
+        "forbidden": [
+            "Kesmek",
+            "Odun",
+            "Ağaç",
+            "Diş",
+            "Marangoz"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "191",
+        "word": "Metre",
+        "forbidden": [
+            "Ölçmek",
+            "Uzunluk",
+            "Mezura",
+            "Sarı",
+            "İnşaat"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "192",
+        "word": "Bant",
+        "forbidden": [
+            "Yapıştırmak",
+            "Koli",
+            "Şeffaf",
+            "Kağıt",
+            "Rulo"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "193",
+        "word": "Makas",
+        "forbidden": [
+            "Kesmek",
+            "Kağıt",
+            "Kumaş",
+            "Keskin",
+            "Okul"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "194",
+        "word": "Zımba",
+        "forbidden": [
+            "Kağıt",
+            "Birleştirmek",
+            "Tel",
+            "Ofis",
+            "Basmak"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "195",
+        "word": "Ataş",
+        "forbidden": [
+            "Kağıt",
+            "Tutmak",
+            "Metal",
+            "Ofis",
+            "Küçük"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "196",
+        "word": "Silgi",
+        "forbidden": [
+            "Silmek",
+            "Yanlış",
+            "Kalem",
+            "Okul",
+            "Kauçuk"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "197",
+        "word": "Cetvel",
+        "forbidden": [
+            "Ölçmek",
+            "Düz",
+            "Çizmek",
+            "Okul",
+            "Santimetre"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "198",
+        "word": "Pergel",
+        "forbidden": [
+            "Daire",
+            "Çizmek",
+            "Okul",
+            "Matematik",
+            "Uç"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "199",
+        "word": "Hesap Makinesi",
+        "forbidden": [
+            "İşlem",
+            "Matematik",
+            "Sayı",
+            "Toplamak",
+            "Çarpmak"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "200",
+        "word": "Projeksiyon",
+        "forbidden": [
+            "Görüntü",
+            "Yansıtmak",
+            "Sinema",
+            "Sunum",
+            "Perde"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "201",
+        "word": "Doktor",
+        "forbidden": [
+            "Hastane",
+            "Hasta",
+            "İlaç",
+            "Muayene",
+            "Beyaz Önlük"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "202",
+        "word": "Öğretmen",
+        "forbidden": [
+            "Okul",
+            "Öğrenci",
+            "Ders",
+            "Sınıf",
+            "Eğitim"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "203",
+        "word": "Polis",
+        "forbidden": [
+            "Suçlu",
+            "Karakol",
+            "Üniforma",
+            "Silah",
+            "Güvenlik"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "204",
+        "word": "İtfaiyeci",
+        "forbidden": [
+            "Yangın",
+            "Su",
+            "Hortum",
+            "Kırmızı",
+            "Kurtarmak"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "205",
+        "word": "Aşçı",
+        "forbidden": [
+            "Yemek",
+            "Mutfak",
+            "Restoran",
+            "Şef",
+            "Lezzetli"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "206",
+        "word": "Pilot",
+        "forbidden": [
+            "Uçak",
+            "Havalimanı",
+            "Uçmak",
+            "Kaptan",
+            "Kokpit"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "207",
+        "word": "Şoför",
+        "forbidden": [
+            "Araba",
+            "Sürmek",
+            "Otobüs",
+            "Taksi",
+            "Yolcu"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "208",
+        "word": "Berber",
+        "forbidden": [
+            "Saç",
+            "Kesmek",
+            "Makas",
+            "Tıraş",
+            "Erkek"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "209",
+        "word": "Kuaför",
+        "forbidden": [
+            "Saç",
+            "Boya",
+            "Kadın",
+            "Fön",
+            "Güzellik"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "210",
+        "word": "Terzi",
+        "forbidden": [
+            "Kıyafet",
+            "Dikmek",
+            "İğne",
+            "İplik",
+            "Kumaş"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "211",
+        "word": "Çiftçi",
+        "forbidden": [
+            "Tarla",
+            "Ekmek",
+            "Hayvan",
+            "Köy",
+            "Traktör"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "212",
+        "word": "Balıkçı",
+        "forbidden": [
+            "Deniz",
+            "Balık",
+            "Olta",
+            "Ağ",
+            "Tekne"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "213",
+        "word": "Postacı",
+        "forbidden": [
+            "Mektup",
+            "Kargo",
+            "Dağıtmak",
+            "Haber",
+            "Çanta"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "214",
+        "word": "Dişçi",
+        "forbidden": [
+            "Diş",
+            "Ağrı",
+            "Dolgu",
+            "Çekmek",
+            "Koltuk"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "215",
+        "word": "Hemşire",
+        "forbidden": [
+            "Hastane",
+            "İğne",
+            "Doktor",
+            "Yardım",
+            "Hasta"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "216",
+        "word": "Veteriner",
+        "forbidden": [
+            "Hayvan",
+            "Doktor",
+            "Kedi",
+            "Köpek",
+            "Klinik"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "217",
+        "word": "Mimar",
+        "forbidden": [
+            "Bina",
+            "Çizim",
+            "Plan",
+            "Ev",
+            "Tasarım"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "218",
+        "word": "Mühendis",
+        "forbidden": [
+            "Bina",
+            "Proje",
+            "Çizim",
+            "İnşaat",
+            "Makine"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "219",
+        "word": "Avukat",
+        "forbidden": [
+            "Mahkeme",
+            "Dava",
+            "Hakim",
+            "Savunmak",
+            "Cübbe"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "220",
+        "word": "Hakim",
+        "forbidden": [
+            "Mahkeme",
+            "Karar",
+            "Çekiç",
+            "Adalet",
+            "Cübbe"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "221",
+        "word": "Savcı",
+        "forbidden": [
+            "Mahkeme",
+            "Suç",
+            "İddianame",
+            "Adliye",
+            "Hukuk"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "222",
+        "word": "Asker",
+        "forbidden": [
+            "Ordu",
+            "Silah",
+            "Vatan",
+            "Nöbet",
+            "Kamuflaj"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "223",
+        "word": "Futbolcu",
+        "forbidden": [
+            "Top",
+            "Gol",
+            "Maç",
+            "Saha",
+            "Takım"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "224",
+        "word": "Şarkıcı",
+        "forbidden": [
+            "Mikrofon",
+            "Sahne",
+            "Konser",
+            "Ses",
+            "Müzik"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "225",
+        "word": "Oyuncu",
+        "forbidden": [
+            "Film",
+            "Dizi",
+            "Sahne",
+            "Rol",
+            "Tiyatro"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "226",
+        "word": "Yazar",
+        "forbidden": [
+            "Kitap",
+            "Hikaye",
+            "Roman",
+            "Kalem",
+            "Okumak"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "227",
+        "word": "Ressam",
+        "forbidden": [
+            "Resim",
+            "Boya",
+            "Fırça",
+            "Tuval",
+            "Sanat"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "228",
+        "word": "Fotoğrafçı",
+        "forbidden": [
+            "Kamera",
+            "Çekmek",
+            "Resim",
+            "Poz",
+            "Flash"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "229",
+        "word": "Kasiyer",
+        "forbidden": [
+            "Market",
+            "Para",
+            "Kasa",
+            "Fiş",
+            "Alışveriş"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "230",
+        "word": "Garson",
+        "forbidden": [
+            "Sipariş",
+            "Restoran",
+            "Yemek",
+            "Servis",
+            "Bahşiş"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "231",
+        "word": "Eczacı",
+        "forbidden": [
+            "İlaç",
+            "Eczane",
+            "Reçete",
+            "Hasta",
+            "Sağlık"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "232",
+        "word": "Psikolog",
+        "forbidden": [
+            "Terapi",
+            "Konuşmak",
+            "Sorun",
+            "Dinlemek",
+            "Ruh"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "233",
+        "word": "Diyetisyen",
+        "forbidden": [
+            "Kilo",
+            "Yemek",
+            "Sağlık",
+            "Liste",
+            "Zayıflamak"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "234",
+        "word": "Fizyoterapist",
+        "forbidden": [
+            "Hareket",
+            "Kas",
+            "Tedavi",
+            "Egzersiz",
+            "Fizik"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "235",
+        "word": "Hostes",
+        "forbidden": [
+            "Uçak",
+            "Servis",
+            "Yolcu",
+            "Kabin",
+            "Uçuş"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "236",
+        "word": "Kaptan",
+        "forbidden": [
+            "Gemi",
+            "Deniz",
+            "Dümen",
+            "Yolculuk",
+            "Tayfa"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "237",
+        "word": "Astronot",
+        "forbidden": [
+            "Uzay",
+            "Roket",
+            "Ay",
+            "NASA",
+            "Kıyafet"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "238",
+        "word": "Bilim İnsanı",
+        "forbidden": [
+            "Deney",
+            "Laboratuvar",
+            "Araştırma",
+            "Buluş",
+            "Önlük"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "239",
+        "word": "Arkeolog",
+        "forbidden": [
+            "Kazı",
+            "Tarih",
+            "Eski",
+            "Kemik",
+            "Toprak"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "240",
+        "word": "Gazeteci",
+        "forbidden": [
+            "Haber",
+            "Röportaj",
+            "Gazete",
+            "Yazmak",
+            "Basın"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "241",
+        "word": "Spiker",
+        "forbidden": [
+            "Haber",
+            "Televizyon",
+            "Sunmak",
+            "Mikrofon",
+            "Canlı"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "242",
+        "word": "Yönetmen",
+        "forbidden": [
+            "Film",
+            "Kamera",
+            "Motor",
+            "Kestik",
+            "Set"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "243",
+        "word": "Senarist",
+        "forbidden": [
+            "Senaryo",
+            "Yazmak",
+            "Film",
+            "Dizi",
+            "Hikaye"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "244",
+        "word": "Besteci",
+        "forbidden": [
+            "Müzik",
+            "Nota",
+            "Şarkı",
+            "Yazmak",
+            "Melodi"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "245",
+        "word": "Müzisyen",
+        "forbidden": [
+            "Enstrüman",
+            "Çalmak",
+            "Müzik",
+            "Nota",
+            "Grup"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "246",
+        "word": "Dansçı",
+        "forbidden": [
+            "Dans",
+            "Sahne",
+            "Müzik",
+            "Ritim",
+            "Bale"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "247",
+        "word": "Manken",
+        "forbidden": [
+            "Podyum",
+            "Moda",
+            "Kıyafet",
+            "Defile",
+            "Fotoğraf"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "248",
+        "word": "Tasarımcı",
+        "forbidden": [
+            "Moda",
+            "Grafik",
+            "Çizim",
+            "Yaratıcı",
+            "Dizayn"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "249",
+        "word": "Yazılımcı",
+        "forbidden": [
+            "Kod",
+            "Bilgisayar",
+            "Program",
+            "Uygulama",
+            "Geliştirici"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "250",
+        "word": "Bankacı",
+        "forbidden": [
+            "Para",
+            "Banka",
+            "Kredi",
+            "Hesap",
+            "Gişe"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "251",
+        "word": "Aktüer",
+        "forbidden": [
+            "Sigorta",
+            "Risk",
+            "Hesap",
+            "Matematik",
+            "İstatistik"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "252",
+        "word": "Biyolog",
+        "forbidden": [
+            "Canlı",
+            "Bilim",
+            "Doğa",
+            "Hücre",
+            "Laboratuvar"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "253",
+        "word": "Jeolog",
+        "forbidden": [
+            "Yer",
+            "Kaya",
+            "Deprem",
+            "Bilim",
+            "Toprak"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "254",
+        "word": "Astronom",
+        "forbidden": [
+            "Yıldız",
+            "Gezegen",
+            "Uzay",
+            "Teleskop",
+            "Gök"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "255",
+        "word": "Sosyolog",
+        "forbidden": [
+            "Toplum",
+            "İnsan",
+            "Davranış",
+            "Bilim",
+            "Araştırma"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "256",
+        "word": "Filozof",
+        "forbidden": [
+            "Düşünce",
+            "Felsefe",
+            "Bilgi",
+            "Sorgulamak",
+            "Mantık"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "257",
+        "word": "Diplomat",
+        "forbidden": [
+            "Ülke",
+            "Temsil",
+            "Elçi",
+            "Dışişleri",
+            "Siyaset"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "258",
+        "word": "Çevirmen",
+        "forbidden": [
+            "Dil",
+            "Tercüme",
+            "Yabancı",
+            "Konuşmak",
+            "Yazmak"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "259",
+        "word": "Rehber",
+        "forbidden": [
+            "Turist",
+            "Gezmek",
+            "Anlatmak",
+            "Seyahat",
+            "Bilgi"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "260",
+        "word": "Kurye",
+        "forbidden": [
+            "Paket",
+            "Teslim",
+            "Motor",
+            "Hızlı",
+            "Kargo"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "261",
+        "word": "Emlakçı",
+        "forbidden": [
+            "Ev",
+            "Satmak",
+            "Kiralık",
+            "Daire",
+            "Tapu"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "262",
+        "word": "Marangoz",
+        "forbidden": [
+            "Ahşap",
+            "Tahta",
+            "Mobilya",
+            "Testere",
+            "Usta"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "263",
+        "word": "Tesisatçı",
+        "forbidden": [
+            "Su",
+            "Boru",
+            "Tamir",
+            "Musluk",
+            "Kaçak"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "264",
+        "word": "Elektrikçi",
+        "forbidden": [
+            "Kablo",
+            "Ampul",
+            "Priz",
+            "Tamir",
+            "Işık"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "265",
+        "word": "Bahçıvan",
+        "forbidden": [
+            "Çiçek",
+            "Bahçe",
+            "Toprak",
+            "Sulamak",
+            "Ağaç"
+        ],
+        "category": "professions",
+        "difficulty": "hard"
+    },
+    {
+        "id": "266",
+        "word": "Bilgisayar",
+        "forbidden": [
+            "Ekran",
+            "Klavye",
+            "Mouse",
+            "İnternet",
+            "Teknoloji"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "267",
+        "word": "İnternet",
+        "forbidden": [
+            "Web",
+            "Site",
+            "Online",
+            "Bağlantı",
+            "Wifi"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "268",
+        "word": "Klavye",
+        "forbidden": [
+            "Tuş",
+            "Yazmak",
+            "Harf",
+            "Bilgisayar",
+            "QWERTY"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "269",
+        "word": "Mouse",
+        "forbidden": [
+            "Fare",
+            "Tık",
+            "İmleç",
+            "Bilgisayar",
+            "Kaydırmak"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "270",
+        "word": "Ekran",
+        "forbidden": [
+            "Monitör",
+            "Görüntü",
+            "Televizyon",
+            "Piksel",
+            "Bilgisayar"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "271",
+        "word": "Oyun",
+        "forbidden": [
+            "Eğlence",
+            "Konsol",
+            "Bilgisayar",
+            "Gamer",
+            "PlayStation"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "272",
+        "word": "Kod",
+        "forbidden": [
+            "Yazılım",
+            "Programlama",
+            "Satır",
+            "Bilgisayar",
+            "Dil"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "273",
+        "word": "Hacker",
+        "forbidden": [
+            "Siber",
+            "Güvenlik",
+            "Kırmak",
+            "Bilgisayar",
+            "Siyah"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "274",
+        "word": "Virüs",
+        "forbidden": [
+            "Zararlı",
+            "Bulaşmak",
+            "Antivirüs",
+            "Bilgisayar",
+            "Hasta"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "275",
+        "word": "Şifre",
+        "forbidden": [
+            "Parola",
+            "Gizli",
+            "Giriş",
+            "Güvenlik",
+            "Unutmak"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "276",
+        "word": "Email",
+        "forbidden": [
+            "Posta",
+            "Göndermek",
+            "İnternet",
+            "Mesaj",
+            "@"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "277",
+        "word": "Google",
+        "forbidden": [
+            "Arama",
+            "Motor",
+            "İnternet",
+            "Bulmak",
+            "Site"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "278",
+        "word": "YouTube",
+        "forbidden": [
+            "Video",
+            "İzlemek",
+            "Kanal",
+            "Abone",
+            "İnternet"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "279",
+        "word": "Facebook",
+        "forbidden": [
+            "Sosyal",
+            "Medya",
+            "Arkadaş",
+            "Paylaşmak",
+            "Mavi"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "280",
+        "word": "Instagram",
+        "forbidden": [
+            "Fotoğraf",
+            "Hikaye",
+            "Takip",
+            "Beğeni",
+            "Sosyal"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "281",
+        "word": "Twitter",
+        "forbidden": [
+            "Tweet",
+            "Kuş",
+            "Mavi",
+            "Sosyal",
+            "Medya"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "282",
+        "word": "WhatsApp",
+        "forbidden": [
+            "Mesaj",
+            "Arama",
+            "Yeşil",
+            "Uygulama",
+            "Telefon"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "283",
+        "word": "Wifi",
+        "forbidden": [
+            "Kablosuz",
+            "İnternet",
+            "Bağlantı",
+            "Modem",
+            "Şifre"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "284",
+        "word": "Tablet",
+        "forbidden": [
+            "Dokunmatik",
+            "iPad",
+            "Bilgisayar",
+            "Ekran",
+            "Büyük"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "285",
+        "word": "Laptop",
+        "forbidden": [
+            "Dizüstü",
+            "Bilgisayar",
+            "Taşınabilir",
+            "Şarj",
+            "Klavye"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "286",
+        "word": "Algorithm",
+        "forbidden": [
+            "Kod",
+            "Matematik",
+            "Sıralama",
+            "Mantık",
+            "Adım"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "287",
+        "word": "Bug",
+        "forbidden": [
+            "Hata",
+            "Böcek",
+            "Kod",
+            "Düzeltmek",
+            "Yazılım"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "288",
+        "word": "Database",
+        "forbidden": [
+            "Veri",
+            "SQL",
+            "Tablo",
+            "Saklamak",
+            "Bilgi"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "289",
+        "word": "Frontend",
+        "forbidden": [
+            "Tasarım",
+            "Arayüz",
+            "Kullanıcı",
+            "HTML",
+            "CSS"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "290",
+        "word": "Server",
+        "forbidden": [
+            "Sunucu",
+            "Veri",
+            "İnternet",
+            "Barındırmak",
+            "Cloud"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "291",
+        "word": "Cloud",
+        "forbidden": [
+            "Bulut",
+            "Depolama",
+            "İnternet",
+            "AWS",
+            "Azure"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "292",
+        "word": "App",
+        "forbidden": [
+            "Uygulama",
+            "Mobil",
+            "Telefon",
+            "İndirmek",
+            "Store"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "293",
+        "word": "Browser",
+        "forbidden": [
+            "Tarayıcı",
+            "Chrome",
+            "İnternet",
+            "Gezinmek",
+            "Site"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "294",
+        "word": "Cookie",
+        "forbidden": [
+            "Çerez",
+            "Veri",
+            "Site",
+            "İzlemek",
+            "Tarayıcı"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "295",
+        "word": "Firewall",
+        "forbidden": [
+            "Duvar",
+            "Güvenlik",
+            "Ağ",
+            "Koruma",
+            "Engel"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "296",
+        "word": "Linux",
+        "forbidden": [
+            "İşletim Sistemi",
+            "Penguen",
+            "Açık Kaynak",
+            "Windows",
+            "Terminal"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "297",
+        "word": "Windows",
+        "forbidden": [
+            "İşletim Sistemi",
+            "Microsoft",
+            "Pencere",
+            "PC",
+            "Bill Gates"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "298",
+        "word": "Apple",
+        "forbidden": [
+            "Mac",
+            "iPhone",
+            "Elma",
+            "Steve Jobs",
+            "iOS"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "299",
+        "word": "Android",
+        "forbidden": [
+            "Google",
+            "Telefon",
+            "Mobil",
+            "Robot",
+            "Samsung"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "300",
+        "word": "Java",
+        "forbidden": [
+            "Dil",
+            "Kahve",
+            "Kod",
+            "Programlama",
+            "Sınıf"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "301",
+        "word": "Python",
+        "forbidden": [
+            "Dil",
+            "Yılan",
+            "Kod",
+            "Programlama",
+            "Veri"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "302",
+        "word": "HTML",
+        "forbidden": [
+            "Web",
+            "Site",
+            "Dil",
+            "Etiket",
+            "Tasarım"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "303",
+        "word": "CSS",
+        "forbidden": [
+            "Stil",
+            "Tasarım",
+            "Renk",
+            "Web",
+            "Görünüm"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "304",
+        "word": "SQL",
+        "forbidden": [
+            "Veritabanı",
+            "Sorgu",
+            "Dil",
+            "Veri",
+            "Tablo"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "305",
+        "word": "Git",
+        "forbidden": [
+            "Versiyon",
+            "Kontrol",
+            "Depo",
+            "Github",
+            "Commit"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "306",
+        "word": "Backend",
+        "forbidden": [
+            "Sunucu",
+            "API",
+            "Veritabanı",
+            "Arka Plan",
+            "Logic"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "307",
+        "word": "API",
+        "forbidden": [
+            "Arayüz",
+            "Bağlantı",
+            "Veri",
+            "Entegrasyon",
+            "Rest"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "308",
+        "word": "Framework",
+        "forbidden": [
+            "Çatı",
+            "Kütüphane",
+            "Yapı",
+            "Kod",
+            "React"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "309",
+        "word": "Compiler",
+        "forbidden": [
+            "Derleyici",
+            "Kod",
+            "Çevirmek",
+            "Makine",
+            "Dil"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "310",
+        "word": "Encryption",
+        "forbidden": [
+            "Şifreleme",
+            "Güvenlik",
+            "Kripto",
+            "Gizli",
+            "Veri"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "311",
+        "word": "Blockchain",
+        "forbidden": [
+            "Zincir",
+            "Kripto",
+            "Bitcoin",
+            "Dağıtık",
+            "Veri"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "312",
+        "word": "Machine Learning",
+        "forbidden": [
+            "Yapay Zeka",
+            "Öğrenme",
+            "Veri",
+            "Model",
+            "Algoritma"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "313",
+        "word": "Docker",
+        "forbidden": [
+            "Konteyner",
+            "Sanal",
+            "Dağıtım",
+            "Gemi",
+            "Balina"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "314",
+        "word": "Kubernetes",
+        "forbidden": [
+            "Orkestrasyon",
+            "Konteyner",
+            "Google",
+            "Yönetim",
+            "Cluster"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "315",
+        "word": "Open Source",
+        "forbidden": [
+            "Açık Kaynak",
+            "Kod",
+            "Ücretsiz",
+            "Topluluk",
+            "Lisans"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "316",
+        "word": "Full Stack",
+        "forbidden": [
+            "Frontend",
+            "Backend",
+            "Geliştirici",
+            "Tümü",
+            "Web"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "317",
+        "word": "DevOps",
+        "forbidden": [
+            "Geliştirme",
+            "Operasyon",
+            "Süreç",
+            "Otomasyon",
+            "CI/CD"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "318",
+        "word": "Agile",
+        "forbidden": [
+            "Çevik",
+            "Yöntem",
+            "Scrum",
+            "Sprint",
+            "Yazılım"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "319",
+        "word": "Scrum",
+        "forbidden": [
+            "Toplantı",
+            "Sprint",
+            "Agile",
+            "Yöntem",
+            "Takım"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "320",
+        "word": "Debug",
+        "forbidden": [
+            "Hata",
+            "Ayıklamak",
+            "Kod",
+            "Düzeltmek",
+            "Test"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "321",
+        "word": "Futbol",
+        "forbidden": [
+            "Top",
+            "Gol",
+            "Kale",
+            "Saha",
+            "11"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "322",
+        "word": "Basketbol",
+        "forbidden": [
+            "Pota",
+            "Smaç",
+            "Top",
+            "5",
+            "Salon"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "323",
+        "word": "Voleybol",
+        "forbidden": [
+            "File",
+            "Smaç",
+            "Top",
+            "6",
+            "Plaj"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "324",
+        "word": "Tenis",
+        "forbidden": [
+            "Raket",
+            "Top",
+            "Kort",
+            "File",
+            "Wimbledon"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "325",
+        "word": "Yüzme",
+        "forbidden": [
+            "Havuz",
+            "Su",
+            "Mayo",
+            "Kulaç",
+            "Bone"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "326",
+        "word": "Koşu",
+        "forbidden": [
+            "Yarış",
+            "Hız",
+            "Atletizm",
+            "Maraton",
+            "Ayakkabı"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "327",
+        "word": "Boks",
+        "forbidden": [
+            "Eldiven",
+            "Ring",
+            "Yumruk",
+            "Nakavt",
+            "Dövüş"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "328",
+        "word": "Güreş",
+        "forbidden": [
+            "Minder",
+            "Spor",
+            "Tuş",
+            "Yağlı",
+            "Ata"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "329",
+        "word": "Kayak",
+        "forbidden": [
+            "Kar",
+            "Kış",
+            "Dağ",
+            "Kızak",
+            "Bot"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "330",
+        "word": "Bisiklet",
+        "forbidden": [
+            "Pedal",
+            "Tekerlek",
+            "Sürmek",
+            "Kask",
+            "Zincir"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "331",
+        "word": "Golf",
+        "forbidden": [
+            "Sopa",
+            "Delik",
+            "Çim",
+            "Top",
+            "Zengin"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "332",
+        "word": "Masa Tenisi",
+        "forbidden": [
+            "Pinpon",
+            "Raket",
+            "Masa",
+            "Küçük",
+            "File"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "333",
+        "word": "Halter",
+        "forbidden": [
+            "Ağırlık",
+            "Kaldırmak",
+            "Bar",
+            "Güç",
+            "Naim"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "334",
+        "word": "Okçuluk",
+        "forbidden": [
+            "Yay",
+            "Ok",
+            "Hedef",
+            "Atmak",
+            "Mete Gazoz"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "335",
+        "word": "Bowling",
+        "forbidden": [
+            "Labut",
+            "Top",
+            "Devirmek",
+            "Salon",
+            "Strike"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "336",
+        "word": "Penaltı",
+        "forbidden": [
+            "Futbol",
+            "Gol",
+            "Kaleci",
+            "Ceza Sahası",
+            "Vuruş"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "337",
+        "word": "Ofsayt",
+        "forbidden": [
+            "Futbol",
+            "Bayrak",
+            "Hakem",
+            "İleri",
+            "Pas"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "338",
+        "word": "Korner",
+        "forbidden": [
+            "Köşe",
+            "Vuruş",
+            "Futbol",
+            "Kale",
+            "Top"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "339",
+        "word": "Faul",
+        "forbidden": [
+            "Hata",
+            "Düdük",
+            "Hakem",
+            "Ceza",
+            "Kural"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "340",
+        "word": "Sarı Kart",
+        "forbidden": [
+            "Uyarı",
+            "Hakem",
+            "Futbol",
+            "Ceza",
+            "Renk"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "341",
+        "word": "Kırmızı Kart",
+        "forbidden": [
+            "İhraç",
+            "Hakem",
+            "Futbol",
+            "Oyun Dışı",
+            "Renk"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "342",
+        "word": "Smaç",
+        "forbidden": [
+            "Basketbol",
+            "Pota",
+            "Zıplamak",
+            "Sayı",
+            "El"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "343",
+        "word": "Turnike",
+        "forbidden": [
+            "Basketbol",
+            "Sayı",
+            "Adım",
+            "Pota",
+            "Atış"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "344",
+        "word": "Üçlük",
+        "forbidden": [
+            "Basketbol",
+            "Sayı",
+            "Çizgi",
+            "Uzak",
+            "Atış"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "345",
+        "word": "Servis",
+        "forbidden": [
+            "Başlamak",
+            "Voleybol",
+            "Tenis",
+            "Atış",
+            "Top"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "346",
+        "word": "Manşet",
+        "forbidden": [
+            "Voleybol",
+            "Kol",
+            "Vuruş",
+            "Pas",
+            "Top"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "347",
+        "word": "Blok",
+        "forbidden": [
+            "Voleybol",
+            "File",
+            "Engel",
+            "Zıplamak",
+            "El"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "348",
+        "word": "Ace",
+        "forbidden": [
+            "Tenis",
+            "Servis",
+            "Sayı",
+            "Raket",
+            "Vuruş"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "349",
+        "word": "Tie-break",
+        "forbidden": [
+            "Uzatma",
+            "Tenis",
+            "Voleybol",
+            "Set",
+            "Beraberlik"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "350",
+        "word": "Nakavt",
+        "forbidden": [
+            "Boks",
+            "Yumruk",
+            "Yerde",
+            "Bitmek",
+            "Saymak"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "351",
+        "word": "Hattrick",
+        "forbidden": [
+            "Üç",
+            "Gol",
+            "Futbol",
+            "Maç",
+            "Oyuncu"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "352",
+        "word": "Asist",
+        "forbidden": [
+            "Pas",
+            "Gol",
+            "Yardım",
+            "Futbol",
+            "Basketbol"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "353",
+        "word": "Rebound",
+        "forbidden": [
+            "Basketbol",
+            "Top",
+            "Pota",
+            "Sekmek",
+            "Almak"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "354",
+        "word": "Libero",
+        "forbidden": [
+            "Voleybol",
+            "Forma",
+            "Savunma",
+            "Farklı",
+            "Oyuncu"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "355",
+        "word": "Grand Slam",
+        "forbidden": [
+            "Tenis",
+            "Turnuva",
+            "Büyük",
+            "Dört",
+            "Şampiyon"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "356",
+        "word": "Pole Pozisyonu",
+        "forbidden": [
+            "Formula 1",
+            "Yarış",
+            "Birinci",
+            "Sıralama",
+            "Başlangıç"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "357",
+        "word": "Pit Stop",
+        "forbidden": [
+            "Formula 1",
+            "Lastik",
+            "Durmak",
+            "Değişim",
+            "Hız"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "358",
+        "word": "Deplasman",
+        "forbidden": [
+            "Misafir",
+            "Saha",
+            "Dışarı",
+            "Maç",
+            "Seyirci"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "359",
+        "word": "Derbi",
+        "forbidden": [
+            "Maç",
+            "Ezeli",
+            "Rakip",
+            "Şehir",
+            "Fenerbahçe Galatasaray"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "360",
+        "word": "Röveşata",
+        "forbidden": [
+            "Futbol",
+            "Vuruş",
+            "Hava",
+            "Ters",
+            "Gol"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "361",
+        "word": "Panenka",
+        "forbidden": [
+            "Penaltı",
+            "Aşırtma",
+            "Vuruş",
+            "Futbol",
+            "Kaleci"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "362",
+        "word": "Alley-oop",
+        "forbidden": [
+            "Basketbol",
+            "Pas",
+            "Havada",
+            "Smaç",
+            "Takım"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "363",
+        "word": "Touchdown",
+        "forbidden": [
+            "Amerikan Futbolu",
+            "Sayı",
+            "Çizgi",
+            "Top",
+            "Gol"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "364",
+        "word": "Home Run",
+        "forbidden": [
+            "Beyzbol",
+            "Vuruş",
+            "Sayı",
+            "Dışarı",
+            "Sopa"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "365",
+        "word": "Ippon",
+        "forbidden": [
+            "Judo",
+            "Puan",
+            "Tam",
+            "Sırt",
+            "Bitmek"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "366",
+        "word": "Titanic",
+        "forbidden": [
+            "Gemi",
+            "Buzdağı",
+            "Batmak",
+            "Leonardo",
+            "Aşk"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "367",
+        "word": "Avatar",
+        "forbidden": [
+            "Mavi",
+            "Uzaylı",
+            "Pandora",
+            "Film",
+            "Kuyruk"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "368",
+        "word": "Harry Potter",
+        "forbidden": [
+            "Büyü",
+            "Asa",
+            "Okul",
+            "Gözlük",
+            "Yara"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "369",
+        "word": "Matrix",
+        "forbidden": [
+            "Kırmızı",
+            "Hap",
+            "Simülasyon",
+            "Neo",
+            "Siyah"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "370",
+        "word": "Joker",
+        "forbidden": [
+            "Batman",
+            "Palyaço",
+            "Kötü",
+            "Gülmek",
+            "Gotham"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "371",
+        "word": "Batman",
+        "forbidden": [
+            "Yarasa",
+            "Kahraman",
+            "Gotham",
+            "Joker",
+            "Zengin"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "372",
+        "word": "Superman",
+        "forbidden": [
+            "Uçmak",
+            "Güçlü",
+            "Kırmızı",
+            "Pelerin",
+            "Kripton"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "373",
+        "word": "Örümcek Adam",
+        "forbidden": [
+            "Ağ",
+            "Isırık",
+            "Kırmızı",
+            "Kahraman",
+            "Duvar"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "374",
+        "word": "Yüzüklerin Efendisi",
+        "forbidden": [
+            "Yüzük",
+            "Hobbit",
+            "Orta Dünya",
+            "Gandalf",
+            "Elf"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "375",
+        "word": "Star Wars",
+        "forbidden": [
+            "Yıldız",
+            "Savaş",
+            "Işın Kılıcı",
+            "Uzay",
+            "Jedi"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "376",
+        "word": "Buz Devri",
+        "forbidden": [
+            "Mamut",
+            "Sincap",
+            "Fındık",
+            "Buz",
+            "Animasyon"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "377",
+        "word": "Shrek",
+        "forbidden": [
+            "Yeşil",
+            "Dev",
+            "Eşek",
+            "Prenses",
+            "Bataklık"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "378",
+        "word": "Oyuncak Hikayesi",
+        "forbidden": [
+            "Oyuncak",
+            "Kovboy",
+            "Uzaylı",
+            "Buzz",
+            "Woody"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "379",
+        "word": "Aslan Kral",
+        "forbidden": [
+            "Simba",
+            "Aslan",
+            "Afrika",
+            "Kral",
+            "Amca"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "380",
+        "word": "Nemo",
+        "forbidden": [
+            "Balık",
+            "Kayıp",
+            "Baba",
+            "Okyanus",
+            "Turuncu"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "381",
+        "word": "Inception",
+        "forbidden": [
+            "Rüya",
+            "Uyku",
+            "Leonardo",
+            "Topaç",
+            "Bilinçaltı"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "382",
+        "word": "Interstellar",
+        "forbidden": [
+            "Uzay",
+            "Delik",
+            "Zaman",
+            "Baba",
+            "Mısır"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "383",
+        "word": "Fight Club",
+        "forbidden": [
+            "Dövüş",
+            "Sabun",
+            "Brad Pitt",
+            "Kural",
+            "Kulüp"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "384",
+        "word": "Pulp Fiction",
+        "forbidden": [
+            "Tarantino",
+            "Dans",
+            "Siyah",
+            "Çanta",
+            "Film"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "385",
+        "word": "Godfather",
+        "forbidden": [
+            "Baba",
+            "Mafya",
+            "İtalya",
+            "Teklif",
+            "Aile"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "386",
+        "word": "Forrest Gump",
+        "forbidden": [
+            "Koşmak",
+            "Çikolata",
+            "Kutu",
+            "Tom Hanks",
+            "Saf"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "387",
+        "word": "Gladyatör",
+        "forbidden": [
+            "Roma",
+            "Savaş",
+            "Kılıç",
+            "Arena",
+            "İmparator"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "388",
+        "word": "Terminatör",
+        "forbidden": [
+            "Robot",
+            "Gelecek",
+            "Arnold",
+            "Makine",
+            "Yok Etmek"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "389",
+        "word": "Rocky",
+        "forbidden": [
+            "Boks",
+            "Dövüş",
+            "İtalyan",
+            "Şampiyon",
+            "Merdiven"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "390",
+        "word": "Geleceğe Dönüş",
+        "forbidden": [
+            "Zaman",
+            "Araba",
+            "Doktor",
+            "Geçmiş",
+            "DeLorean"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "391",
+        "word": "Karayip Korsanları",
+        "forbidden": [
+            "Korsan",
+            "Gemi",
+            "Jack Sparrow",
+            "Deniz",
+            "Hazine"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "392",
+        "word": "Hızlı ve Öfkeli",
+        "forbidden": [
+            "Araba",
+            "Yarış",
+            "Hız",
+            "Aile",
+            "Aksiyon"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "393",
+        "word": "Hababam Sınıfı",
+        "forbidden": [
+            "Okul",
+            "Komedi",
+            "İnek Şaban",
+            "Mahmut Hoca",
+            "Kopya"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "394",
+        "word": "Tosun Paşa",
+        "forbidden": [
+            "Hamam",
+            "Yeşilçam",
+            "Kemal Sunal",
+            "Tellioğulları",
+            "Paşa"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "395",
+        "word": "Süt Kardeşler",
+        "forbidden": [
+            "Gulyabani",
+            "Korku",
+            "Komedi",
+            "Şaban",
+            "Ramazan"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "396",
+        "word": "Yönetmen",
+        "forbidden": [
+            "Film",
+            "Kamera",
+            "Motor",
+            "Kestik",
+            "Set"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "397",
+        "word": "Senaryo",
+        "forbidden": [
+            "Yazmak",
+            "Hikaye",
+            "Metin",
+            "Diyalog",
+            "Film"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "398",
+        "word": "Kurgu",
+        "forbidden": [
+            "Montaj",
+            "Kesmek",
+            "Birleştirmek",
+            "Sahne",
+            "Edit"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "399",
+        "word": "Dublör",
+        "forbidden": [
+            "Tehlikeli",
+            "Sahne",
+            "Yerine",
+            "Aksiyon",
+            "Atlamak"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "400",
+        "word": "Figüran",
+        "forbidden": [
+            "Arka",
+            "Rol",
+            "Konuşmaz",
+            "Kalabalık",
+            "Oyuncu"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "401",
+        "word": "Oscar",
+        "forbidden": [
+            "Ödül",
+            "Heykel",
+            "Altın",
+            "Film",
+            "Tören"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "402",
+        "word": "Cannes",
+        "forbidden": [
+            "Festival",
+            "Fransa",
+            "Film",
+            "Ödül",
+            "Palmiye"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "403",
+        "word": "IMDb",
+        "forbidden": [
+            "Puan",
+            "Site",
+            "Film",
+            "Liste",
+            "Yıldız"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "404",
+        "word": "Gişe",
+        "forbidden": [
+            "Sinema",
+            "Para",
+            "Bilet",
+            "Rekor",
+            "Hasılat"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "405",
+        "word": "Fragman",
+        "forbidden": [
+            "Tanıtım",
+            "Kısa",
+            "Video",
+            "Film",
+            "Gelecek"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "406",
+        "word": "Spoiler",
+        "forbidden": [
+            "Söylemek",
+            "Son",
+            "Sürpriz",
+            "Bilgi",
+            "Keyif"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "407",
+        "word": "Cameo",
+        "forbidden": [
+            "Kısa",
+            "Görünmek",
+            "Ünlü",
+            "Sürpriz",
+            "Rol"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "408",
+        "word": "Spin-off",
+        "forbidden": [
+            "Yan",
+            "Hikaye",
+            "Dizi",
+            "Karakter",
+            "Ayrı"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "409",
+        "word": "Remake",
+        "forbidden": [
+            "Yeniden",
+            "Yapım",
+            "Eski",
+            "Film",
+            "Tekrar"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "410",
+        "word": "Sequel",
+        "forbidden": [
+            "Devam",
+            "Film",
+            "İkinci",
+            "Seri",
+            "Sonra"
+        ],
+        "category": "movies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "411",
+        "word": "Türkiye",
+        "forbidden": [
+            "Ülke",
+            "Ankara",
+            "İstanbul",
+            "Bayrak",
+            "Vatan"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "412",
+        "word": "İstanbul",
+        "forbidden": [
+            "Boğaz",
+            "Şehir",
+            "Köprü",
+            "Tarih",
+            "Kalabalık"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "413",
+        "word": "Ankara",
+        "forbidden": [
+            "Başkent",
+            "Anıtkabir",
+            "Şehir",
+            "Meclis",
+            "Türkiye"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "414",
+        "word": "İzmir",
+        "forbidden": [
+            "Ege",
+            "Deniz",
+            "Boyoz",
+            "Saat Kulesi",
+            "Şehir"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "415",
+        "word": "Antalya",
+        "forbidden": [
+            "Turizm",
+            "Deniz",
+            "Yaz",
+            "Tatil",
+            "Akdeniz"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "416",
+        "word": "Paris",
+        "forbidden": [
+            "Fransa",
+            "Eyfel",
+            "Şehir",
+            "Başkent",
+            "Avrupa"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "417",
+        "word": "Londra",
+        "forbidden": [
+            "İngiltere",
+            "Saat",
+            "Kraliçe",
+            "Yağmur",
+            "Başkent"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "418",
+        "word": "New York",
+        "forbidden": [
+            "Amerika",
+            "Özgürlük",
+            "Heykel",
+            "Şehir",
+            "Bina"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "419",
+        "word": "Çin",
+        "forbidden": [
+            "Asya",
+            "Kalabalık",
+            "Duvar",
+            "Pirinç",
+            "Ülke"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "420",
+        "word": "Japonya",
+        "forbidden": [
+            "Ada",
+            "Sushi",
+            "Teknoloji",
+            "Asya",
+            "Tokyo"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "421",
+        "word": "Mısır",
+        "forbidden": [
+            "Piramit",
+            "Firavun",
+            "Çöl",
+            "Afrika",
+            "Nil"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "422",
+        "word": "İtalya",
+        "forbidden": [
+            "Pizza",
+            "Makarna",
+            "Roma",
+            "Çizme",
+            "Avrupa"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "423",
+        "word": "Almanya",
+        "forbidden": [
+            "Avrupa",
+            "Araba",
+            "Berlin",
+            "Ülke",
+            "Gurbetçi"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "424",
+        "word": "Rusya",
+        "forbidden": [
+            "Soğuk",
+            "Büyük",
+            "Moskova",
+            "Votka",
+            "Ülke"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "425",
+        "word": "Brezilya",
+        "forbidden": [
+            "Futbol",
+            "Güney Amerika",
+            "Samba",
+            "Amazon",
+            "Rio"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "426",
+        "word": "Kıta",
+        "forbidden": [
+            "Asya",
+            "Avrupa",
+            "Afrika",
+            "Büyük",
+            "Kara"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "427",
+        "word": "Okyanus",
+        "forbidden": [
+            "Deniz",
+            "Büyük",
+            "Su",
+            "Pasifik",
+            "Atlas"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "428",
+        "word": "Dağ",
+        "forbidden": [
+            "Yüksek",
+            "Zirve",
+            "Tırmanmak",
+            "Ağrı",
+            "Everest"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "429",
+        "word": "Nehir",
+        "forbidden": [
+            "Su",
+            "Akarsu",
+            "Uzun",
+            "Nil",
+            "Fırat"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "430",
+        "word": "Göl",
+        "forbidden": [
+            "Su",
+            "Durgun",
+            "Van",
+            "Tuz",
+            "Tatlı"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "431",
+        "word": "Ada",
+        "forbidden": [
+            "Deniz",
+            "Kara",
+            "Dört",
+            "Taraf",
+            "Kıbrıs"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "432",
+        "word": "Yarımada",
+        "forbidden": [
+            "Üç",
+            "Taraf",
+            "Deniz",
+            "Kara",
+            "Türkiye"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "433",
+        "word": "Çöl",
+        "forbidden": [
+            "Kum",
+            "Sıcak",
+            "Susuz",
+            "Sahra",
+            "Deve"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "434",
+        "word": "Orman",
+        "forbidden": [
+            "Ağaç",
+            "Yeşil",
+            "Amazon",
+            "Yağmur",
+            "Hayvan"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "435",
+        "word": "Kutup",
+        "forbidden": [
+            "Soğuk",
+            "Buz",
+            "Kuzey",
+            "Güney",
+            "Ayı"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "436",
+        "word": "Ekvator",
+        "forbidden": [
+            "Çizgi",
+            "Sıcak",
+            "Dünya",
+            "Orta",
+            "Enlem"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "437",
+        "word": "Başkent",
+        "forbidden": [
+            "Şehir",
+            "Yönetim",
+            "Merkez",
+            "Ülke",
+            "Ankara"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "438",
+        "word": "Nüfus",
+        "forbidden": [
+            "İnsan",
+            "Sayı",
+            "Kalabalık",
+            "Yaşamak",
+            "Kişi"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "439",
+        "word": "Harita",
+        "forbidden": [
+            "Dünya",
+            "Yer",
+            "Yön",
+            "Kağıt",
+            "Atlas"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "440",
+        "word": "Pusula",
+        "forbidden": [
+            "Yön",
+            "Kuzey",
+            "Güney",
+            "İğne",
+            "Bulmak"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "441",
+        "word": "Meridyen",
+        "forbidden": [
+            "Boylam",
+            "Çizgi",
+            "Saat",
+            "Greenwich",
+            "Dünya"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "442",
+        "word": "Paralel",
+        "forbidden": [
+            "Enlem",
+            "Çizgi",
+            "Ekvator",
+            "Dünya",
+            "Derece"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "443",
+        "word": "Rakım",
+        "forbidden": [
+            "Yükseklik",
+            "Deniz",
+            "Seviye",
+            "Dağ",
+            "Metre"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "444",
+        "word": "Debi",
+        "forbidden": [
+            "Akış",
+            "Su",
+            "Nehir",
+            "Hız",
+            "Miktar"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "445",
+        "word": "Erozyon",
+        "forbidden": [
+            "Toprak",
+            "Aşınma",
+            "Rüzgar",
+            "Su",
+            "Kaybı"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "446",
+        "word": "Heyelan",
+        "forbidden": [
+            "Toprak",
+            "Kayma",
+            "Yağmur",
+            "Eğim",
+            "Felaket"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "447",
+        "word": "Tsunami",
+        "forbidden": [
+            "Dalga",
+            "Deprem",
+            "Deniz",
+            "Japonya",
+            "Felaket"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "448",
+        "word": "Volkan",
+        "forbidden": [
+            "Yanardağ",
+            "Lav",
+            "Patlama",
+            "Kül",
+            "Dağ"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "449",
+        "word": "Fay Hattı",
+        "forbidden": [
+            "Deprem",
+            "Kırık",
+            "Yer",
+            "Hareket",
+            "Sarsıntı"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "450",
+        "word": "Atmosfer",
+        "forbidden": [
+            "Hava",
+            "Katman",
+            "Gaz",
+            "Dünya",
+            "Nefes"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "451",
+        "word": "İklim",
+        "forbidden": [
+            "Hava",
+            "Sıcaklık",
+            "Yağış",
+            "Uzun",
+            "Bölge"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "452",
+        "word": "Muson",
+        "forbidden": [
+            "Yağmur",
+            "Asya",
+            "Rüzgar",
+            "Yaz",
+            "İklim"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "453",
+        "word": "Vaha",
+        "forbidden": [
+            "Çöl",
+            "Su",
+            "Yeşil",
+            "Ağaç",
+            "Hayat"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "454",
+        "word": "Kanyon",
+        "forbidden": [
+            "Vadi",
+            "Derin",
+            "Kaya",
+            "Amerika",
+            "Nehir"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "455",
+        "word": "Fiyord",
+        "forbidden": [
+            "Norveç",
+            "Körfez",
+            "Buzul",
+            "Deniz",
+            "Kıyı"
+        ],
+        "category": "geography",
+        "difficulty": "hard"
+    },
+    {
+        "id": "456",
+        "word": "Okul",
+        "forbidden": [
+            "Öğrenci",
+            "Öğretmen",
+            "Sınıf",
+            "Ders",
+            "Zil"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "457",
+        "word": "Tatil",
+        "forbidden": [
+            "Yaz",
+            "Deniz",
+            "Güneş",
+            "Dinlenmek",
+            "Okul"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "458",
+        "word": "Müzik",
+        "forbidden": [
+            "Şarkı",
+            "Dinlemek",
+            "Nota",
+            "Ses",
+            "Radyo"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "459",
+        "word": "Renk",
+        "forbidden": [
+            "Kırmızı",
+            "Mavi",
+            "Sarı",
+            "Boya",
+            "Gökkuşağı"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "460",
+        "word": "Para",
+        "forbidden": [
+            "Lira",
+            "Dolar",
+            "Kağıt",
+            "Harcamak",
+            "Cüzdan"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "461",
+        "word": "Zaman",
+        "forbidden": [
+            "Saat",
+            "Dakika",
+            "Geçmek",
+            "Gün",
+            "Yıl"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "462",
+        "word": "Aile",
+        "forbidden": [
+            "Anne",
+            "Baba",
+            "Çocuk",
+            "Kardeş",
+            "Ev"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "463",
+        "word": "Arkadaş",
+        "forbidden": [
+            "Dost",
+            "Oyun",
+            "Sevmek",
+            "Güven",
+            "Okul"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "464",
+        "word": "Oyun",
+        "forbidden": [
+            "Eğlence",
+            "Çocuk",
+            "Park",
+            "Bilgisayar",
+            "Saklambaç"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "465",
+        "word": "Kitap",
+        "forbidden": [
+            "Okumak",
+            "Sayfa",
+            "Bilgi",
+            "Hikaye",
+            "Kütüphane"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "466",
+        "word": "Bayram",
+        "forbidden": [
+            "Tatil",
+            "Şeker",
+            "Kurban",
+            "El Öpmek",
+            "Ziyaret"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "467",
+        "word": "Doğum Günü",
+        "forbidden": [
+            "Pasta",
+            "Mum",
+            "Hediye",
+            "Parti",
+            "Yaş"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "468",
+        "word": "Yılbaşı",
+        "forbidden": [
+            "Aralık",
+            "Ocak",
+            "Ağaç",
+            "Hediye",
+            "Noel"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "469",
+        "word": "Düğün",
+        "forbidden": [
+            "Gelin",
+            "Damat",
+            "Evlenmek",
+            "Tören",
+            "Halay"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "470",
+        "word": "Cenaze",
+        "forbidden": [
+            "Ölüm",
+            "Mezar",
+            "Tören",
+            "Ağlamak",
+            "Toprak"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "471",
+        "word": "Demokrasi",
+        "forbidden": [
+            "Seçim",
+            "Halk",
+            "Oy",
+            "Yönetim",
+            "Özgürlük"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "472",
+        "word": "Adalet",
+        "forbidden": [
+            "Hukuk",
+            "Mahkeme",
+            "Eşitlik",
+            "Terazi",
+            "Hak"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "473",
+        "word": "Özgürlük",
+        "forbidden": [
+            "Hürriyet",
+            "Bağımsızlık",
+            "Kuş",
+            "Hapis",
+            "İrade"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "474",
+        "word": "Barış",
+        "forbidden": [
+            "Savaş",
+            "Güvercin",
+            "Huzur",
+            "Anlaşma",
+            "Dünya"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "475",
+        "word": "Savaş",
+        "forbidden": [
+            "Barış",
+            "Silah",
+            "Asker",
+            "Ölüm",
+            "Çatışma"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "476",
+        "word": "Ekonomi",
+        "forbidden": [
+            "Para",
+            "Borsa",
+            "Dolar",
+            "Enflasyon",
+            "Ticaret"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "477",
+        "word": "Kültür",
+        "forbidden": [
+            "Sanat",
+            "Gelenek",
+            "Toplum",
+            "Yaşam",
+            "Miras"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "478",
+        "word": "Sanat",
+        "forbidden": [
+            "Resim",
+            "Müzik",
+            "Tiyatro",
+            "Eser",
+            "Yaratıcılık"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "479",
+        "word": "Bilim",
+        "forbidden": [
+            "Deney",
+            "Araştırma",
+            "Teknoloji",
+            "Bilgi",
+            "Gerçek"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "480",
+        "word": "Tarih",
+        "forbidden": [
+            "Geçmiş",
+            "Olay",
+            "Zaman",
+            "Eski",
+            "Ders"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "481",
+        "word": "Gelecek",
+        "forbidden": [
+            "Zaman",
+            "Yarın",
+            "Plan",
+            "Hayal",
+            "İleri"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "482",
+        "word": "Hayal",
+        "forbidden": [
+            "Rüya",
+            "Düşünmek",
+            "Gerçek",
+            "Umut",
+            "Gelecek"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "483",
+        "word": "Başarı",
+        "forbidden": [
+            "Kazanmak",
+            "Çalışmak",
+            "Hedef",
+            "Sonuç",
+            "Mutluluk"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "484",
+        "word": "Mutluluk",
+        "forbidden": [
+            "Huzur",
+            "Gülmek",
+            "Sevinç",
+            "Duygu",
+            "Üzüntü"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "485",
+        "word": "Korku",
+        "forbidden": [
+            "Karanlık",
+            "Ürkmek",
+            "Cesaret",
+            "Duygu",
+            "Kaçmak"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "486",
+        "word": "Paradoks",
+        "forbidden": [
+            "Çelişki",
+            "Mantık",
+            "Döngü",
+            "İmkansız",
+            "Durum"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "487",
+        "word": "Metafor",
+        "forbidden": [
+            "Benzetme",
+            "Mecaz",
+            "Anlam",
+            "Edebiyat",
+            "Söz"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "488",
+        "word": "İroni",
+        "forbidden": [
+            "Ters",
+            "Alay",
+            "Durum",
+            "Komik",
+            "Söz"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "489",
+        "word": "Empati",
+        "forbidden": [
+            "Duygu",
+            "Anlamak",
+            "Başkası",
+            "Hissetmek",
+            "Yerine"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "490",
+        "word": "Nostalji",
+        "forbidden": [
+            "Geçmiş",
+            "Özlem",
+            "Eski",
+            "Hatıra",
+            "Duygu"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "491",
+        "word": "Melankoli",
+        "forbidden": [
+            "Hüzün",
+            "Mutsuzluk",
+            "Duygu",
+            "Depresyon",
+            "Karanlık"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "492",
+        "word": "Ütopya",
+        "forbidden": [
+            "Hayal",
+            "Mükemmel",
+            "Dünya",
+            "Gelecek",
+            "İmkansız"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "493",
+        "word": "Distopya",
+        "forbidden": [
+            "Kötü",
+            "Gelecek",
+            "Dünya",
+            "Karanlık",
+            "Baskı"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "494",
+        "word": "Kaos",
+        "forbidden": [
+            "Karmaşa",
+            "Düzen",
+            "Karışıklık",
+            "Kargaşa",
+            "Olay"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "495",
+        "word": "Teori",
+        "forbidden": [
+            "Kuram",
+            "Bilim",
+            "Fikir",
+            "Kanıt",
+            "Pratik"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "496",
+        "word": "Hipotez",
+        "forbidden": [
+            "Varsayım",
+            "Deney",
+            "Bilim",
+            "Test",
+            "Fikir"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "497",
+        "word": "Analiz",
+        "forbidden": [
+            "İnceleme",
+            "Detay",
+            "Veri",
+            "Sonuç",
+            "Parça"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "498",
+        "word": "Sentez",
+        "forbidden": [
+            "Birleştirme",
+            "Bütün",
+            "Parça",
+            "Sonuç",
+            "Oluşum"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "499",
+        "word": "Strateji",
+        "forbidden": [
+            "Plan",
+            "Taktik",
+            "Hedef",
+            "Yol",
+            "Savaş"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "500",
+        "word": "Vizyon",
+        "forbidden": [
+            "Görüş",
+            "Gelecek",
+            "Hedef",
+            "Bakış",
+            "Ufuk"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "gen_1",
+        "word": "Atatürk",
+        "forbidden": [
+            "Türkiye",
+            "Kurucu",
+            "Cumhuriyet",
+            "Mustafa",
+            "Kemal"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_2",
+        "word": "Einstein",
+        "forbidden": [
+            "Fizik",
+            "İzafiyet",
+            "Bilim",
+            "Atom",
+            "Zeka"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_3",
+        "word": "Mona Lisa",
+        "forbidden": [
+            "Tablo",
+            "Leonardo",
+            "Da Vinci",
+            "Gülümseme",
+            "Müze"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "gen_4",
+        "word": "Piramit",
+        "forbidden": [
+            "Mısır",
+            "Firavun",
+            "Üçgen",
+            "Mezar",
+            "Mumya"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_5",
+        "word": "DNA",
+        "forbidden": [
+            "Genetik",
+            "Sarmal",
+            "Hücre",
+            "Kalıtım",
+            "Biyoloji"
+        ],
+        "category": "general",
+        "difficulty": "hard"
+    },
+    {
+        "id": "gen_6",
+        "word": "Shakespeare",
+        "forbidden": [
+            "Yazar",
+            "Tiyatro",
+            "Hamlet",
+            "İngiliz",
+            "Romeo"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "gen_7",
+        "word": "Ay",
+        "forbidden": [
+            "Dünya",
+            "Uydu",
+            "Gece",
+            "Güneş",
+            "Krater"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_9",
+        "word": "Elektrik",
+        "forbidden": [
+            "Ampul",
+            "Edison",
+            "Tesla",
+            "Priz",
+            "Enerji"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_11",
+        "word": "Napolyon",
+        "forbidden": [
+            "Fransa",
+            "İmparator",
+            "Savaş",
+            "Komutan",
+            "Waterloo"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "gen_12",
+        "word": "Mozart",
+        "forbidden": [
+            "Müzik",
+            "Besteci",
+            "Piyano",
+            "Klasik",
+            "Avusturya"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "gen_13",
+        "word": "Van Gogh",
+        "forbidden": [
+            "Ressam",
+            "Kulak",
+            "Yıldızlı Gece",
+            "Hollanda",
+            "Sanat"
+        ],
+        "category": "general",
+        "difficulty": "medium"
+    },
+    {
+        "id": "gen_14",
+        "word": "Newton",
+        "forbidden": [
+            "Elma",
+            "Yerçekimi",
+            "Fizik",
+            "Bilim",
+            "Kanun"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_15",
+        "word": "Oksijen",
+        "forbidden": [
+            "Hava",
+            "Nefes",
+            "Yaşam",
+            "Gaz",
+            "Element"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_17",
+        "word": "Everest",
+        "forbidden": [
+            "Dağ",
+            "Zirve",
+            "Himalaya",
+            "Yüksek",
+            "Tırmanmak"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "gen_18",
+        "word": "Amazon",
+        "forbidden": [
+            "Nehir",
+            "Orman",
+            "Güney Amerika",
+            "Brezilya",
+            "Uzun"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "gen_20",
+        "word": "Çin Seddi",
+        "forbidden": [
+            "Duvar",
+            "Uzun",
+            "Asya",
+            "Savunma",
+            "Tarihi"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "501",
+        "word": "Ahtapot",
+        "forbidden": [
+            "Deniz",
+            "Sekiz",
+            "Kol",
+            "Mürekkep",
+            "Yumuşak"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "502",
+        "word": "Pelikan",
+        "forbidden": [
+            "Kuş",
+            "Gaga",
+            "Balık",
+            "Deniz",
+            "Kese"
+        ],
+        "category": "animals",
+        "difficulty": "medium"
+    },
+    {
+        "id": "503",
+        "word": "Kunduz",
+        "forbidden": [
+            "Baraj",
+            "Diş",
+            "Ağaç",
+            "Nehir",
+            "Kemirmek"
+        ],
+        "category": "animals",
+        "difficulty": "hard"
+    },
+    {
+        "id": "504",
+        "word": "Mantı",
+        "forbidden": [
+            "Kayseri",
+            "Yoğurt",
+            "Sarımsak",
+            "Hamur",
+            "Kıyma"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "505",
+        "word": "Baklava",
+        "forbidden": [
+            "Tatlı",
+            "Fıstık",
+            "Ceviz",
+            "Yufka",
+            "Şerbet"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "506",
+        "word": "Künefe",
+        "forbidden": [
+            "Peynir",
+            "Hatay",
+            "Kadayıf",
+            "Şerbet",
+            "Sıcak"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "507",
+        "word": "Sandalye",
+        "forbidden": [
+            "Oturmak",
+            "Masa",
+            "Ayak",
+            "Ahşap",
+            "Mobilya"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "508",
+        "word": "Şemsiye",
+        "forbidden": [
+            "Yağmur",
+            "Islanmak",
+            "Açmak",
+            "Güneş",
+            "Korunmak"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "509",
+        "word": "Anahtar",
+        "forbidden": [
+            "Kapı",
+            "Kilit",
+            "Açmak",
+            "Metal",
+            "Çilingir"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "510",
+        "word": "Gitar",
+        "forbidden": [
+            "Müzik",
+            "Tel",
+            "Çalmak",
+            "Enstrüman",
+            "Akustik"
+        ],
+        "category": "general",
+        "difficulty": "easy"
+    },
+    {
+        "id": "511",
+        "word": "İstanbul",
+        "forbidden": [
+            "Boğaz",
+            "Köprü",
+            "Asya",
+            "Avrupa",
+            "Şehir"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "512",
+        "word": "Ankara",
+        "forbidden": [
+            "Başkent",
+            "Anıtkabir",
+            "Meclis",
+            "Türkiye",
+            "Şehir"
+        ],
+        "category": "geography",
+        "difficulty": "easy"
+    },
+    {
+        "id": "513",
+        "word": "Kapadokya",
+        "forbidden": [
+            "Balon",
+            "Peri Bacaları",
+            "Nevşehir",
+            "Turist",
+            "Mağara"
+        ],
+        "category": "geography",
+        "difficulty": "medium"
+    },
+    {
+        "id": "514",
+        "word": "Bilgisayar",
+        "forbidden": [
+            "Ekran",
+            "Klavye",
+            "Mouse",
+            "İnternet",
+            "Teknoloji"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "515",
+        "word": "Telefon",
+        "forbidden": [
+            "Aramak",
+            "Konuşmak",
+            "Cep",
+            "Akıllı",
+            "Mesaj"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "516",
+        "word": "Gözlük",
+        "forbidden": [
+            "Göz",
+            "Görmek",
+            "Çerçeve",
+            "Cam",
+            "Numaralı"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "517",
+        "word": "Titanik",
+        "forbidden": [
+            "Gemi",
+            "Buzdağı",
+            "Batmak",
+            "Leonardo DiCaprio",
+            "Film"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "518",
+        "word": "Matrix",
+        "forbidden": [
+            "Neo",
+            "Hap",
+            "Sanal",
+            "Ajan",
+            "Bilim Kurgu"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "519",
+        "word": "Yüzüklerin Efendisi",
+        "forbidden": [
+            "Frodo",
+            "Yüzük",
+            "Gandalf",
+            "Hobbit",
+            "Orta Dünya"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "520",
+        "word": "Hababam Sınıfı",
+        "forbidden": [
+            "İnek Şaban",
+            "Mahmut Hoca",
+            "Okul",
+            "Komedi",
+            "Kopya"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "521",
+        "word": "Doktor",
+        "forbidden": [
+            "Hastane",
+            "Hasta",
+            "İlaç",
+            "Muayene",
+            "Ameliyat"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "522",
+        "word": "Öğretmen",
+        "forbidden": [
+            "Okul",
+            "Öğrenci",
+            "Ders",
+            "Sınıf",
+            "Tahta"
+        ],
+        "category": "professions",
+        "difficulty": "easy"
+    },
+    {
+        "id": "523",
+        "word": "Mühendis",
+        "forbidden": [
+            "Proje",
+            "İnşaat",
+            "Hesap",
+            "Bina",
+            "Makine"
+        ],
+        "category": "professions",
+        "difficulty": "medium"
+    },
+    {
+        "id": "524",
+        "word": "Yazılım",
+        "forbidden": [
+            "Bilgisayar",
+            "Kod",
+            "Program",
+            "Uygulama",
+            "Geliştirici"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "525",
+        "word": "Algoritma",
+        "forbidden": [
+            "Mantık",
+            "Sıralama",
+            "Kod",
+            "Akış",
+            "Çözüm"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "526",
+        "word": "Bug",
+        "forbidden": [
+            "Hata",
+            "Böcek",
+            "Kod",
+            "Düzeltmek",
+            "Yazılım"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "527",
+        "word": "Futbol",
+        "forbidden": [
+            "Top",
+            "Gol",
+            "Kale",
+            "Maç",
+            "Stadyum"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "528",
+        "word": "Basketbol",
+        "forbidden": [
+            "Pota",
+            "Top",
+            "Smaç",
+            "NBA",
+            "Parke"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "529",
+        "word": "Voleybol",
+        "forbidden": [
+            "File",
+            "Smaç",
+            "Manşet",
+            "Servis",
+            "Takım"
+        ],
+        "category": "sports",
+        "difficulty": "easy"
+    },
+    {
+        "id": "530",
+        "word": "Tenis",
+        "forbidden": [
+            "Raket",
+            "Kort",
+            "Top",
+            "Wimbledon",
+            "Set"
+        ],
+        "category": "sports",
+        "difficulty": "medium"
+    },
+    {
+        "id": "531",
+        "word": "HTML",
+        "forbidden": [
+            "Etiket",
+            "Web",
+            "Sayfa",
+            "İskelet",
+            "Dil"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "532",
+        "word": "CSS",
+        "forbidden": [
+            "Stil",
+            "Renk",
+            "Tasarım",
+            "Görünüm",
+            "HTML"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "533",
+        "word": "JavaScript",
+        "forbidden": [
+            "Dil",
+            "Web",
+            "Etkileşim",
+            "Fonksiyon",
+            "Tarayıcı"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "534",
+        "word": "React",
+        "forbidden": [
+            "Facebook",
+            "Kütüphane",
+            "Bileşen",
+            "Frontend",
+            "JavaScript"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "535",
+        "word": "API",
+        "forbidden": [
+            "Arayüz",
+            "Veri",
+            "Bağlantı",
+            "İstek",
+            "Sunucu"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "536",
+        "word": "Frontend",
+        "forbidden": [
+            "Ön",
+            "Yüz",
+            "Tasarım",
+            "Kullanıcı",
+            "Arayüz"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "537",
+        "word": "Backend",
+        "forbidden": [
+            "Arka",
+            "Sunucu",
+            "Veritabanı",
+            "Mantık",
+            "Kod"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "538",
+        "word": "Full Stack",
+        "forbidden": [
+            "Hem",
+            "Ön",
+            "Arka",
+            "Geliştirici",
+            "Tümü"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "539",
+        "word": "Responsive",
+        "forbidden": [
+            "Uyumlu",
+            "Mobil",
+            "Ekran",
+            "Boyut",
+            "Tasarım"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "540",
+        "word": "Domain",
+        "forbidden": [
+            "Alan",
+            "Adı",
+            "Site",
+            "Adres",
+            "Com"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "541",
+        "word": "Hosting",
+        "forbidden": [
+            "Barındırma",
+            "Sunucu",
+            "Site",
+            "Yayın",
+            "Alan"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "542",
+        "word": "Server",
+        "forbidden": [
+            "Sunucu",
+            "Bilgisayar",
+            "Veri",
+            "Hizmet",
+            "Ağ"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "543",
+        "word": "Database",
+        "forbidden": [
+            "Veritabanı",
+            "Veri",
+            "Saklamak",
+            "SQL",
+            "Tablo"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "544",
+        "word": "SQL",
+        "forbidden": [
+            "Sorgu",
+            "Dil",
+            "Veritabanı",
+            "Tablo",
+            "Veri"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "545",
+        "word": "Git",
+        "forbidden": [
+            "Versiyon",
+            "Kontrol",
+            "Depo",
+            "Commit",
+            "Github"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "546",
+        "word": "Github",
+        "forbidden": [
+            "Git",
+            "Depo",
+            "Kod",
+            "Paylaşmak",
+            "Site"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "547",
+        "word": "Framework",
+        "forbidden": [
+            "Çatı",
+            "İskelet",
+            "Kütüphane",
+            "Hazır",
+            "Yapı"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "548",
+        "word": "Library",
+        "forbidden": [
+            "Kütüphane",
+            "Kod",
+            "Hazır",
+            "Fonksiyon",
+            "Kitaplık"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "549",
+        "word": "Browser",
+        "forbidden": [
+            "Tarayıcı",
+            "Chrome",
+            "İnternet",
+            "Gezinmek",
+            "Site"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "550",
+        "word": "Cookie",
+        "forbidden": [
+            "Çerez",
+            "Veri",
+            "Tarayıcı",
+            "Saklamak",
+            "Site"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "551",
+        "word": "Algoritma",
+        "forbidden": [
+            "Adım",
+            "Çözüm",
+            "Yol",
+            "Mantık",
+            "Akış"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "552",
+        "word": "Değişken",
+        "forbidden": [
+            "Veri",
+            "Tutmak",
+            "Değer",
+            "İsim",
+            "Variable"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "553",
+        "word": "Döngü",
+        "forbidden": [
+            "Tekrar",
+            "Loop",
+            "For",
+            "While",
+            "Dönmek"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "554",
+        "word": "Fonksiyon",
+        "forbidden": [
+            "İşlev",
+            "Metot",
+            "Parametre",
+            "Döndürmek",
+            "Kod"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "555",
+        "word": "Array",
+        "forbidden": [
+            "Dizi",
+            "Liste",
+            "Eleman",
+            "Sıralı",
+            "Veri"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "556",
+        "word": "String",
+        "forbidden": [
+            "Metin",
+            "Yazı",
+            "Karakter",
+            "Tırnak",
+            "Veri"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "557",
+        "word": "Integer",
+        "forbidden": [
+            "Tam",
+            "Sayı",
+            "Rakam",
+            "Veri",
+            "Türü"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "558",
+        "word": "Boolean",
+        "forbidden": [
+            "Doğru",
+            "Yanlış",
+            "True",
+            "False",
+            "Mantıksal"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "559",
+        "word": "If-Else",
+        "forbidden": [
+            "Eğer",
+            "Değilse",
+            "Koşul",
+            "Şart",
+            "Karar"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "560",
+        "word": "Debug",
+        "forbidden": [
+            "Hata",
+            "Ayıklamak",
+            "Çözmek",
+            "Kod",
+            "Böcek"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "561",
+        "word": "Compile",
+        "forbidden": [
+            "Derlemek",
+            "Çevirmek",
+            "Kod",
+            "Makine",
+            "Dil"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "562",
+        "word": "Syntax",
+        "forbidden": [
+            "Sözdizimi",
+            "Kural",
+            "Yazım",
+            "Hata",
+            "Dil"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "563",
+        "word": "Binary",
+        "forbidden": [
+            "İkili",
+            "Sıfır",
+            "Bir",
+            "Sistem",
+            "Kod"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "564",
+        "word": "Bit",
+        "forbidden": [
+            "En Küçük",
+            "Veri",
+            "Sıfır",
+            "Bir",
+            "Byte"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "565",
+        "word": "Byte",
+        "forbidden": [
+            "Sekiz",
+            "Bit",
+            "Veri",
+            "Boyut",
+            "Hafıza"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "566",
+        "word": "Pixel",
+        "forbidden": [
+            "Nokta",
+            "Ekran",
+            "Görüntü",
+            "Resim",
+            "Çözünürlük"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "567",
+        "word": "Resolution",
+        "forbidden": [
+            "Çözünürlük",
+            "Ekran",
+            "Kalite",
+            "Boyut",
+            "Netlik"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "568",
+        "word": "Cache",
+        "forbidden": [
+            "Önbellek",
+            "Hafıza",
+            "Hızlı",
+            "Saklamak",
+            "Geçici"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "569",
+        "word": "Cloud",
+        "forbidden": [
+            "Bulut",
+            "İnternet",
+            "Depolama",
+            "Sunucu",
+            "Sanal"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "570",
+        "word": "Open Source",
+        "forbidden": [
+            "Açık",
+            "Kaynak",
+            "Kod",
+            "Ücretsiz",
+            "Paylaşım"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "571",
+        "word": "Scratch",
+        "forbidden": [
+            "Kedi",
+            "Blok",
+            "Çocuk",
+            "Kodlama",
+            "Görsel"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "572",
+        "word": "Blok Kodlama",
+        "forbidden": [
+            "Parça",
+            "Birleştirmek",
+            "Görsel",
+            "Sürükle",
+            "Bırak"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "573",
+        "word": "Flowchart",
+        "forbidden": [
+            "Akış",
+            "Şema",
+            "Diyagram",
+            "Algoritma",
+            "Şekil"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "574",
+        "word": "Pseudocode",
+        "forbidden": [
+            "Yalancı",
+            "Kod",
+            "Taslak",
+            "Algoritma",
+            "Yazı"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "575",
+        "word": "Robotik",
+        "forbidden": [
+            "Robot",
+            "Kodlama",
+            "Mekanik",
+            "Sensör",
+            "Hareket"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "576",
+        "word": "Arduino",
+        "forbidden": [
+            "Kart",
+            "Devre",
+            "Robotik",
+            "Sensör",
+            "Mavi"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "577",
+        "word": "Python",
+        "forbidden": [
+            "Yılan",
+            "Dil",
+            "Kolay",
+            "Yazılım",
+            "Popüler"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "578",
+        "word": "Java",
+        "forbidden": [
+            "Kahve",
+            "Dil",
+            "Nesne",
+            "Android",
+            "Yazılım"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "579",
+        "word": "C++",
+        "forbidden": [
+            "Dil",
+            "Hızlı",
+            "Oyun",
+            "Zor",
+            "Plus"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "580",
+        "word": "Yapay Zeka",
+        "forbidden": [
+            "AI",
+            "Akıllı",
+            "Makine",
+            "Robot",
+            "Gelecek"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "581",
+        "word": "Machine Learning",
+        "forbidden": [
+            "Makine",
+            "Öğrenme",
+            "Veri",
+            "Model",
+            "Eğitim"
+        ],
+        "category": "software",
+        "difficulty": "hard"
+    },
+    {
+        "id": "582",
+        "word": "Big Data",
+        "forbidden": [
+            "Büyük",
+            "Veri",
+            "Analiz",
+            "Hacim",
+            "Bilgi"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "583",
+        "word": "Cyber Security",
+        "forbidden": [
+            "Siber",
+            "Güvenlik",
+            "Hacker",
+            "Koruma",
+            "Saldırı"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "584",
+        "word": "Hacker",
+        "forbidden": [
+            "Korsan",
+            "Sızmak",
+            "Bilgisayar",
+            "Siyah",
+            "Şapkalı"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "585",
+        "word": "Firewall",
+        "forbidden": [
+            "Güvenlik",
+            "Duvar",
+            "Ağ",
+            "Koruma",
+            "Engel"
+        ],
+        "category": "software",
+        "difficulty": "medium"
+    },
+    {
+        "id": "586",
+        "word": "Virus",
+        "forbidden": [
+            "Zararlı",
+            "Yazılım",
+            "Bulaşmak",
+            "Hasta",
+            "Antivirüs"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "587",
+        "word": "Password",
+        "forbidden": [
+            "Şifre",
+            "Parola",
+            "Giriş",
+            "Gizli",
+            "Güvenlik"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "588",
+        "word": "Login",
+        "forbidden": [
+            "Giriş",
+            "Kullanıcı",
+            "Hesap",
+            "Oturum",
+            "Sayfa"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "589",
+        "word": "Logout",
+        "forbidden": [
+            "Çıkış",
+            "Oturum",
+            "Kapatmak",
+            "Hesap",
+            "Ayrılmak"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "590",
+        "word": "Update",
+        "forbidden": [
+            "Güncelleme",
+            "Yenileme",
+            "Sürüm",
+            "Yüklemek",
+            "Son"
+        ],
+        "category": "software",
+        "difficulty": "easy"
+    },
+    {
+        "id": "591",
+        "word": "Nazar Boncuğu",
+        "forbidden": [
+            "Mavi",
+            "Göz",
+            "Cam",
+            "Kem",
+            "İğne"
+        ],
+        "category": "culture",
+        "difficulty": "easy"
+    },
+    {
+        "id": "592",
+        "word": "Çay Bardağı",
+        "forbidden": [
+            "İnce Belli",
+            "Cam",
+            "Sıcak",
+            "Kaşık",
+            "Altlık"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "593",
+        "word": "Okey",
+        "forbidden": [
+            "Taş",
+            "Istaka",
+            "Dörtlü",
+            "Oyun",
+            "Kahvehane"
+        ],
+        "category": "hobbies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "594",
+        "word": "Tavla",
+        "forbidden": [
+            "Zar",
+            "Mars",
+            "Kapı",
+            "Koltuk",
+            "Oyun"
+        ],
+        "category": "hobbies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "595",
+        "word": "Dantel",
+        "forbidden": [
+            "Örtü",
+            "Televizyon",
+            "Tığ",
+            "Çeyiz",
+            "Beyaz"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "596",
+        "word": "Mangal",
+        "forbidden": [
+            "Et",
+            "Kömür",
+            "Piknik",
+            "Yellemek",
+            "Izgara"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "597",
+        "word": "Çeyrek Altın",
+        "forbidden": [
+            "Düğün",
+            "Takı",
+            "Kuyumcu",
+            "İğne",
+            "Para"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "598",
+        "word": "Dolmuş",
+        "forbidden": [
+            "Müsait",
+            "İnecek",
+            "Para",
+            "Şoför",
+            "Minibüs"
+        ],
+        "category": "transport",
+        "difficulty": "easy"
+    },
+    {
+        "id": "599",
+        "word": "Hamam",
+        "forbidden": [
+            "Kese",
+            "Göbek Taşı",
+            "Sıcak",
+            "Yıkanmak",
+            "Tellak"
+        ],
+        "category": "places",
+        "difficulty": "medium"
+    },
+    {
+        "id": "600",
+        "word": "Kına Gecesi",
+        "forbidden": [
+            "Gelin",
+            "Düğün",
+            "Ağlamak",
+            "El",
+            "Yakmak"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "601",
+        "word": "İnce Belli",
+        "forbidden": [
+            "Çay",
+            "Bardak",
+            "Cam",
+            "Şekil",
+            "İçmek"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "602",
+        "word": "Düdüklü Tencere",
+        "forbidden": [
+            "Patlamak",
+            "Buhar",
+            "Yemek",
+            "Hızlı",
+            "Pişirmek"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "603",
+        "word": "Çiğ Köfte",
+        "forbidden": [
+            "Acı",
+            "Limon",
+            "Marul",
+            "Urfa",
+            "Dürüm"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "604",
+        "word": "Karnıyarık",
+        "forbidden": [
+            "Patlıcan",
+            "Kıyma",
+            "Yemek",
+            "Pilav",
+            "Domates"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "605",
+        "word": "Kolonya",
+        "forbidden": [
+            "Limon",
+            "Bayram",
+            "Koku",
+            "Misafir",
+            "El"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "606",
+        "word": "Çekirdek",
+        "forbidden": [
+            "Çitlemek",
+            "Ayçiçeği",
+            "Kabak",
+            "Park",
+            "Dizi"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "607",
+        "word": "Altın Günü",
+        "forbidden": [
+            "Kadın",
+            "Pasta",
+            "Börek",
+            "Toplanmak",
+            "Sıra"
+        ],
+        "category": "culture",
+        "difficulty": "hard"
+    },
+    {
+        "id": "608",
+        "word": "Pazar",
+        "forbidden": [
+            "Meyve",
+            "Sebze",
+            "File",
+            "Alışveriş",
+            "Tezgah"
+        ],
+        "category": "places",
+        "difficulty": "easy"
+    },
+    {
+        "id": "609",
+        "word": "Davul",
+        "forbidden": [
+            "Zurna",
+            "Ramazan",
+            "Düğün",
+            "Çalmak",
+            "Tokmak"
+        ],
+        "category": "music",
+        "difficulty": "easy"
+    },
+    {
+        "id": "610",
+        "word": "Halay",
+        "forbidden": [
+            "Mendil",
+            "Düğün",
+            "Çekmek",
+            "Baş",
+            "Dans"
+        ],
+        "category": "culture",
+        "difficulty": "easy"
+    },
+    {
+        "id": "611",
+        "word": "Kapalıçarşı",
+        "forbidden": [
+            "İstanbul",
+            "Turist",
+            "Altın",
+            "Kuyumcu",
+            "Tarihi"
+        ],
+        "category": "places",
+        "difficulty": "medium"
+    },
+    {
+        "id": "612",
+        "word": "Boğaz Köprüsü",
+        "forbidden": [
+            "İstanbul",
+            "Asya",
+            "Avrupa",
+            "Deniz",
+            "Trafik"
+        ],
+        "category": "places",
+        "difficulty": "easy"
+    },
+    {
+        "id": "613",
+        "word": "Vapur",
+        "forbidden": [
+            "Martı",
+            "Simit",
+            "Deniz",
+            "İstanbul",
+            "İskele"
+        ],
+        "category": "transport",
+        "difficulty": "easy"
+    },
+    {
+        "id": "614",
+        "word": "Akbil",
+        "forbidden": [
+            "Otobüs",
+            "İstanbul",
+            "Basmak",
+            "Kart",
+            "Turnike"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "615",
+        "word": "Simit",
+        "forbidden": [
+            "Susam",
+            "Yuvarlak",
+            "Çay",
+            "Sokak",
+            "Gevrek"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "616",
+        "word": "Kestane",
+        "forbidden": [
+            "Kebap",
+            "Kış",
+            "Soba",
+            "Çizmek",
+            "Sıcak"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "617",
+        "word": "Soba",
+        "forbidden": [
+            "Kömür",
+            "Odun",
+            "Isınmak",
+            "Boru",
+            "Kestane"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "618",
+        "word": "Görücü Usulü",
+        "forbidden": [
+            "Evlenmek",
+            "İstemek",
+            "Aile",
+            "Kahve",
+            "Tuzlu"
+        ],
+        "category": "culture",
+        "difficulty": "hard"
+    },
+    {
+        "id": "619",
+        "word": "Tuzlu Kahve",
+        "forbidden": [
+            "Damat",
+            "Kız İsteme",
+            "İçmek",
+            "Adet",
+            "Gelin"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "620",
+        "word": "Asker Uğurlama",
+        "forbidden": [
+            "Otogar",
+            "Havaya Atmak",
+            "Davul",
+            "Zurna",
+            "En Büyük"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "621",
+        "word": "Tespih",
+        "forbidden": [
+            "Çekmek",
+            "Boncuk",
+            "İp",
+            "Sallamak",
+            "Sabır"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "622",
+        "word": "Kanaviçe",
+        "forbidden": [
+            "İşlemek",
+            "İğne",
+            "İplik",
+            "Çarpı",
+            "Kumaş"
+        ],
+        "category": "hobbies",
+        "difficulty": "hard"
+    },
+    {
+        "id": "623",
+        "word": "Turşu",
+        "forbidden": [
+            "Salatalık",
+            "Sirke",
+            "Limon",
+            "Kavanoz",
+            "Suyu"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "624",
+        "word": "Menemen",
+        "forbidden": [
+            "Yumurta",
+            "Domates",
+            "Biber",
+            "Soğan",
+            "Ekmek"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "625",
+        "word": "Pastırma",
+        "forbidden": [
+            "Kayseri",
+            "Çemen",
+            "Et",
+            "Sucuk",
+            "Koku"
+        ],
+        "category": "food",
+        "difficulty": "medium"
+    },
+    {
+        "id": "626",
+        "word": "Lokum",
+        "forbidden": [
+            "Türk",
+            "Tatlı",
+            "Kutu",
+            "Gül",
+            "Fıstık"
+        ],
+        "category": "food",
+        "difficulty": "easy"
+    },
+    {
+        "id": "627",
+        "word": "Nasreddin Hoca",
+        "forbidden": [
+            "Eşek",
+            "Fıkra",
+            "Kazan",
+            "Göl",
+            "Maya"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "628",
+        "word": "Keloğlan",
+        "forbidden": [
+            "Masal",
+            "Saçsız",
+            "Annesi",
+            "Cüce",
+            "Dev"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "629",
+        "word": "Hacivat",
+        "forbidden": [
+            "Karagöz",
+            "Gölge",
+            "Oyun",
+            "Perde",
+            "Kavuk"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "630",
+        "word": "Horon",
+        "forbidden": [
+            "Karadeniz",
+            "Tepmek",
+            "Kemençe",
+            "Hızlı",
+            "Laz"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "631",
+        "word": "Zeybek",
+        "forbidden": [
+            "Efe",
+            "Ege",
+            "Diz",
+            "Vurmak",
+            "Atatürk"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "632",
+        "word": "Yağlı Güreş",
+        "forbidden": [
+            "Pehlivan",
+            "Kırkpınar",
+            "Edirne",
+            "Kispet",
+            "Spor"
+        ],
+        "category": "sports",
+        "difficulty": "hard"
+    },
+    {
+        "id": "633",
+        "word": "Çaydanlık",
+        "forbidden": [
+            "Demlik",
+            "Su",
+            "Kaynamak",
+            "Alt",
+            "Üst"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "634",
+        "word": "Sini",
+        "forbidden": [
+            "Tepsi",
+            "Yemek",
+            "Büyük",
+            "Metal",
+            "Yer"
+        ],
+        "category": "items",
+        "difficulty": "hard"
+    },
+    {
+        "id": "635",
+        "word": "Oklava",
+        "forbidden": [
+            "Hamur",
+            "Açmak",
+            "Tahta",
+            "Yuvarlak",
+            "Börek"
+        ],
+        "category": "items",
+        "difficulty": "medium"
+    },
+    {
+        "id": "636",
+        "word": "Cezve",
+        "forbidden": [
+            "Kahve",
+            "Sap",
+            "Bakır",
+            "Pişirmek",
+            "Köpük"
+        ],
+        "category": "items",
+        "difficulty": "easy"
+    },
+    {
+        "id": "637",
+        "word": "Tarkan",
+        "forbidden": [
+            "Şarkıcı",
+            "Pop",
+            "Megastar",
+            "Kuzu Kuzu",
+            "Dans"
+        ],
+        "category": "music",
+        "difficulty": "easy"
+    },
+    {
+        "id": "638",
+        "word": "Müslüm Gürses",
+        "forbidden": [
+            "Baba",
+            "Arabesk",
+            "Jilet",
+            "Şarkı",
+            "Damar"
+        ],
+        "category": "music",
+        "difficulty": "medium"
+    },
+    {
+        "id": "639",
+        "word": "Barış Manço",
+        "forbidden": [
+            "Adam",
+            "Çocuk",
+            "Bıyık",
+            "Yüzük",
+            "Şarkı"
+        ],
+        "category": "music",
+        "difficulty": "medium"
+    },
+    {
+        "id": "640",
+        "word": "Kemal Sunal",
+        "forbidden": [
+            "Şaban",
+            "Komedi",
+            "Film",
+            "Yeşilçam",
+            "Gülmek"
+        ],
+        "category": "movies",
+        "difficulty": "easy"
+    },
+    {
+        "id": "641",
+        "word": "Adile Naşit",
+        "forbidden": [
+            "Hafize Ana",
+            "Hababam",
+            "Kahkaha",
+            "Masal",
+            "Kuzucuk"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "642",
+        "word": "Türkan Şoray",
+        "forbidden": [
+            "Sultan",
+            "Göz",
+            "Kanun",
+            "Yeşilçam",
+            "Selvi Boylum"
+        ],
+        "category": "movies",
+        "difficulty": "medium"
+    },
+    {
+        "id": "643",
+        "word": "Pamukkale",
+        "forbidden": [
+            "Denizli",
+            "Traverten",
+            "Beyaz",
+            "Su",
+            "Turist"
+        ],
+        "category": "places",
+        "difficulty": "medium"
+    },
+    {
+        "id": "644",
+        "word": "Anıtkabir",
+        "forbidden": [
+            "Atatürk",
+            "Ankara",
+            "Mezar",
+            "Aslanlı Yol",
+            "Mozole"
+        ],
+        "category": "places",
+        "difficulty": "easy"
+    },
+    {
+        "id": "645",
+        "word": "Peri Bacaları",
+        "forbidden": [
+            "Kapadokya",
+            "Ürgüp",
+            "Balon",
+            "Taş",
+            "Nevşehir"
+        ],
+        "category": "places",
+        "difficulty": "medium"
+    },
+    {
+        "id": "646",
+        "word": "Ayasofya",
+        "forbidden": [
+            "Cami",
+            "Müze",
+            "Kilise",
+            "İstanbul",
+            "Kubbe"
+        ],
+        "category": "places",
+        "difficulty": "medium"
+    },
+    {
+        "id": "647",
+        "word": "Kız Kulesi",
+        "forbidden": [
+            "Deniz",
+            "İstanbul",
+            "Üsküdar",
+            "Yılan",
+            "Ortası"
+        ],
+        "category": "places",
+        "difficulty": "medium"
+    },
+    {
+        "id": "648",
+        "word": "İftar",
+        "forbidden": [
+            "Oruç",
+            "Ramazan",
+            "Akşam",
+            "Ezan",
+            "Top"
+        ],
+        "category": "culture",
+        "difficulty": "easy"
+    },
+    {
+        "id": "649",
+        "word": "Sahur",
+        "forbidden": [
+            "Oruç",
+            "Gece",
+            "Yemek",
+            "Davulcu",
+            "Sabah"
+        ],
+        "category": "culture",
+        "difficulty": "medium"
+    },
+    {
+        "id": "650",
+        "word": "Bayramlaşmak",
+        "forbidden": [
+            "El Öpmek",
+            "Ziyaret",
+            "Şeker",
+            "Harçlık",
+            "Akraba"
+        ],
+        "category": "culture",
+        "difficulty": "easy"
+    }
+]
